@@ -1,5 +1,3 @@
-# exposure
-
 This module is used to tweak the exposure. It is directly linked to the histogram panel. If you
 correct exposure graphically, using the histogram (see Section 3.3.8, “Histogram”), you automatically activate the exposure module. ~~The histogram simply acts as a view for the exposure module.~~
 
