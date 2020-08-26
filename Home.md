@@ -27,7 +27,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] colorcontrast (**draft** https://hackmd.io/KEz-4VvdTQCYEMWbwOZP2g)
  - [ ] colorcorrection
  - [ ] colorin (input color profile)
- - [ ] colorize
+ - [x] colorize (**draft** https://hackmd.io/WWGmMGA5Tb-VSv3o01a3IQ)
  - [ ] colormapping
  - [ ] colorout (output color profile)
  - [ ] colorreconstruction
