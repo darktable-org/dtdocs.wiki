@@ -43,7 +43,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [x] globaltonemap (**draft** https://hackmd.io/JikArtF0RT6l_jziqzyJvw)
  - [ ] graduatednd
  - [ ] grain
- - [ ] hazeremoval
+ - [x] hazeremoval (**draft** https://hackmd.io/zHU9g6RKTLGxLvjS4ifGNw)
  - [x] highlights (highlight reconstruction) (**draft** https://hackmd.io/UUQI4yKGS46EG3CNWwtzEg)
  - [ ] highpass
  - [ ] hotpixels
