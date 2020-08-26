@@ -71,7 +71,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] soften
  - [ ] splittoning
  - [ ] spots
- - [ ] temperature (white balance) (**draft** https://hackmd.io/@7m_Qq3hNRmuq7lUeRPNc7w/darkroom-white-balance)
+ - [ ] temperature (white balance) (**draft** https://hackmd.io/zhZ4qukbRbeYVcGA7jR8uA)
  - [ ] tonecurve
  - [ ] toneequal
  - [ ] tonemap
