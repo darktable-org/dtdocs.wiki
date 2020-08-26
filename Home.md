@@ -8,6 +8,8 @@ A first draft of a section describing how keyboard shortcuts work is here: https
 
 N.B. keep the case the same as the gui (most controls and module names are all lower-case)
 
+The mostly-complete article for exposure might be a good guide as to what is needed.
+
  - [ ] ashift (perspective correction)
  - [ ] atrous (contrast equalizer)
  - [ ] basecurve
