@@ -70,7 +70,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] shadhi (shadows & highlights)
  - [ ] sharpen
  - [ ] soften
- - [ ] splittoning
+ - [x] splittoning (**draft** https://hackmd.io/SUJjmKGnQqKLW-JGdsfzbA)
  - [ ] spots
  - [x] temperature (white balance) (**draft** https://hackmd.io/zhZ4qukbRbeYVcGA7jR8uA)
  - [ ] tonecurve
