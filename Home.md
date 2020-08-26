@@ -47,7 +47,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [x] highlights (highlight reconstruction) (**draft** https://hackmd.io/UUQI4yKGS46EG3CNWwtzEg)
  - [ ] highpass
  - [ ] hotpixels
- - [ ] invert
+ - [ ] invert **@elstoc working on this**
  - [ ] lens
  - [ ] levels
  - [ ] liquify
