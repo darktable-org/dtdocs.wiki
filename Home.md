@@ -59,7 +59,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] negadoctor
  - [ ] nlmeans (denoise nl means)
  - [ ] profile_gamma (unbreak input profile)
- - [ ] rawprepare (raw black/white point) **@elstoc working**
+ - [ ] rawprepare (raw black/white point) (**draft** https://hackmd.io/aixMUpNwSxyA3jCUIc2-Zg)
  - [ ] rawdenoise
  - [ ] relight (fill light)
  - [ ] retouch
