@@ -21,7 +21,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] cacorrect (chromatic aberrations)
  - [ ] channelmixer
  - [ ] clipping (crop & rotate)
- - [ ] colisa (contrast brightness saturation) @elstoc working on this
+ - [ ] colisa (contrast brightness saturation) (**draft** https://hackmd.io/KStyqr5TSGeNDlJRI8lSbA)
  - [ ] colorbalance
  - [ ] colorchecker (color look up table)
  - [ ] colorcontrast
@@ -44,7 +44,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] graduatednd
  - [ ] grain
  - [ ] hazeremoval
- - [ ] highlights (highlight reconstruction)
+ - [ ] highlights (highlight reconstruction) @elstoc working on this
  - [ ] highpass
  - [ ] hotpixels
  - [ ] invert
