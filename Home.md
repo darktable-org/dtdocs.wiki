@@ -24,7 +24,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [x] colisa (contrast brightness saturation) (**draft** https://hackmd.io/KStyqr5TSGeNDlJRI8lSbA)
  - [ ] colorbalance
  - [ ] colorchecker (color look up table)
- - [ ] colorcontrast **@elstoc working**
+ - [x] colorcontrast (**draft** https://hackmd.io/KEz-4VvdTQCYEMWbwOZP2g)
  - [ ] colorcorrection
  - [ ] colorin (input color profile)
  - [ ] colorize
