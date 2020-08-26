@@ -61,7 +61,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] profile_gamma (unbreak input profile)
  - [x] rawprepare (raw black/white point) (**draft** https://hackmd.io/aixMUpNwSxyA3jCUIc2-Zg)
  - [ ] rawdenoise
- - [ ] relight (fill light)
+ - [ ] relight (fill light) **@elstoc working**
  - [ ] retouch
  - [ ] rgbcurve
  - [ ] rgblevels
