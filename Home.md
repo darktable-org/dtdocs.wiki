@@ -32,7 +32,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] colorout (output color profile)
  - [ ] colorreconstruction
  - [ ] colorzones
- - [ ] defringe
+ - [x] defringe (**draft** https://hackmd.io/UxvqVy2pTzGlXS7ODfH04w)
  - [ ] demosaic
  - [ ] denoiseprofile
  - [ ] dither
