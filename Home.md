@@ -40,7 +40,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] filmic (deprecated)
  - [ ] filmicrgb
  - [x] flip (orientation) (**draft** https://hackmd.io/HTTnG5xARxyo0hF0gJLS2Q)
- - [ ] globaltonemap **@elstoc working**
+ - [x] globaltonemap (**draft** https://hackmd.io/JikArtF0RT6l_jziqzyJvw)
  - [ ] graduatednd
  - [ ] grain
  - [ ] hazeremoval
