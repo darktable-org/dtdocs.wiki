@@ -21,7 +21,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] cacorrect (chromatic aberrations)
  - [ ] channelmixer
  - [ ] clipping (crop & rotate)
- - [ ] colisa (contrast brightness saturation)
+ - [ ] colisa (contrast brightness saturation) @elstoc working on this
  - [ ] colorbalance
  - [ ] colorchecker (color look up table)
  - [ ] colorcontrast
