@@ -18,7 +18,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] bilateral (denoise bilateral filter)
  - [ ] bloom
  - [ ] borders (framing)
- - [ ] cacorrect (chromatic aberrations)
+ - [x] cacorrect (chromatic aberrations) (**draft** https://hackmd.io/DPyMvvOLTAiAAuEGiWYjeQ)
  - [ ] channelmixer
  - [ ] clipping (crop & rotate)
  - [x] colisa (contrast brightness saturation) (**draft** https://hackmd.io/KStyqr5TSGeNDlJRI8lSbA)
@@ -54,7 +54,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] lowlight
  - [ ] lowpass
  - [ ] lut3d
- - [ ] mask_manager (is this iop?)
+ - [ ] mask_manager (is this really an iop - is it different from the lib module?)
  - [ ] monochrome
  - [ ] negadoctor
  - [ ] nlmeans (denoise nl means)
