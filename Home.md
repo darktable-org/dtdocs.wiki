@@ -21,7 +21,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] cacorrect (chromatic aberrations)
  - [ ] channelmixer
  - [ ] clipping (crop & rotate)
- - [ ] colisa (contrast brightness saturation) (**draft** https://hackmd.io/KStyqr5TSGeNDlJRI8lSbA)
+ - [x] colisa (contrast brightness saturation) (**draft** https://hackmd.io/KStyqr5TSGeNDlJRI8lSbA)
  - [ ] colorbalance
  - [ ] colorchecker (color look up table)
  - [ ] colorcontrast
@@ -36,15 +36,15 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] demosaic
  - [ ] denoiseprofile
  - [ ] dither
- - [ ] exposure (**draft** https://hackmd.io/VG7UoK2gRaGSr1-CrRz5DA)
+ - [x] exposure (**draft** https://hackmd.io/VG7UoK2gRaGSr1-CrRz5DA)
  - [ ] filmic (deprecated)
  - [ ] filmicrgb
- - [ ] flip (orientation) (**draft** https://hackmd.io/HTTnG5xARxyo0hF0gJLS2Q)
+ - [x] flip (orientation) (**draft** https://hackmd.io/HTTnG5xARxyo0hF0gJLS2Q)
  - [ ] globaltonemap
  - [ ] graduatednd
  - [ ] grain
  - [ ] hazeremoval
- - [ ] highlights (highlight reconstruction) @elstoc working on this
+ - [x] highlights (highlight reconstruction) (**draft** https://hackmd.io/UUQI4yKGS46EG3CNWwtzEg)
  - [ ] highpass
  - [ ] hotpixels
  - [ ] invert
@@ -71,7 +71,7 @@ The mostly-complete article for exposure might be a good guide as to what is nee
  - [ ] soften
  - [ ] splittoning
  - [ ] spots
- - [ ] temperature (white balance) (**draft** https://hackmd.io/zhZ4qukbRbeYVcGA7jR8uA)
+ - [x] temperature (white balance) (**draft** https://hackmd.io/zhZ4qukbRbeYVcGA7jR8uA)
  - [ ] tonecurve
  - [ ] toneequal
  - [ ] tonemap
