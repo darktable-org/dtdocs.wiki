@@ -7,3 +7,74 @@ Module reference documentation:
 - orientation: https://hackmd.io/HTTnG5xARxyo0hF0gJLS2Q
 - exposure: https://hackmd.io/VG7UoK2gRaGSr1-CrRz5DA
 - white balance: https://hackmd.io/@7m_Qq3hNRmuq7lUeRPNc7w/darkroom-white-balance
+
+ - [ ] ashift (perspective correction)
+ - [ ] atrous (contrast equalizer)
+ - [ ] basecurve
+ - [ ] basicadj 
+ - [ ] bilat (local contrast)
+ - [ ] bilateral (denoise bilateral filter)
+ - [ ] bloom
+ - [ ] borders (framing)
+ - [ ] cacorrect (chromatic aberrations)
+ - [ ] channelmixer
+ - [ ] clipping (crop & rotate)
+ - [ ] colisa (contrast brightness saturation)
+ - [ ] colorbalance
+ - [ ] colorchecker (color look up table)
+ - [ ] colorcontrast
+ - [ ] colorcorrection
+ - [ ] colorin (input color profile)
+ - [ ] colorize
+ - [ ] colormapping
+ - [ ] colorout (output color profile)
+ - [ ] colorreconstruction
+ - [ ] colorzones
+ - [ ] defringe
+ - [ ] demosaic
+ - [ ] denoiseprofile
+ - [ ] dither
+ - [ ] exposure (**draft** https://hackmd.io/VG7UoK2gRaGSr1-CrRz5DA)
+ - [ ] filmic (deprecated)
+ - [ ] filmicrgb
+ - [ ] flip (orientation) (**draft** https://hackmd.io/HTTnG5xARxyo0hF0gJLS2Q)
+ - [ ] globaltonemap
+ - [ ] graduatednd
+ - [ ] grain
+ - [ ] hazeremoval
+ - [ ] highlights (highlight reconstruction)
+ - [ ] highpass
+ - [ ] hotpixels
+ - [ ] invert
+ - [ ] lens
+ - [ ] levels
+ - [ ] liquify
+ - [ ] lowlight
+ - [ ] lowpass
+ - [ ] lut3d
+ - [ ] mask_manager (is this iop?)
+ - [ ] monochrome
+ - [ ] negadoctor
+ - [ ] nlmeans (denoise nl means)
+ - [ ] profile_gamma (unbreak input profile)
+ - [ ] rawdenoise
+ - [ ] relight (fill light)
+ - [ ] retouch
+ - [ ] rgbcurve
+ - [ ] rgblevels
+ - [ ] rotatepixels
+ - [ ] scalepixels
+ - [ ] shadhi (shadows & highlights)
+ - [ ] sharpen
+ - [ ] soften
+ - [ ] splittoning
+ - [ ] spots
+ - [ ] temperature (white balance) (**draft** https://hackmd.io/@7m_Qq3hNRmuq7lUeRPNc7w/darkroom-white-balance)
+ - [ ] tonecurve
+ - [ ] toneequal
+ - [ ] tonemap
+ - [ ] velvia
+ - [ ] vibrance
+ - [ ] vignette
+ - [ ] watermark
+ - [ ] zonesystem
