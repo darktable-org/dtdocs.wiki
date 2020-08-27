@@ -25,7 +25,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] colorbalance
  - [x] colorchecker (color look up table) (**draft** https://hackmd.io/T2s30pwFS_S86mg4lz7rXg)
  - [x] colorcontrast (**draft** https://hackmd.io/KEz-4VvdTQCYEMWbwOZP2g)
- - [ ] colorcorrection
+ - [x] colorcorrection (**draft** https://hackmd.io/te605ZFiQD-dE2Go_DE5_g)
  - [x] colorin (input color profile) (**draft needs some section links** https://hackmd.io/XiihDmAmT5uqryWLsJA83w)
  - [x] colorize (**draft** https://hackmd.io/WWGmMGA5Tb-VSv3o01a3IQ)
  - [ ] colormapping
