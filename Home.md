@@ -80,4 +80,4 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] vibrance (**draft** https://hackmd.io/CygmlQ4JSuy8lRnBt0wEeg)
  - [x] vignette (**draft** https://hackmd.io/hF-XxXhURACrfdu5CoY-Kw)
  - [ ] watermark
- - [ ] zonesystem
+ - [x] zonesystem (**draft** https://hackmd.io/mmUlm41GTGuAM56qjl5iqw)
