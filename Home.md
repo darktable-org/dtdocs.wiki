@@ -41,7 +41,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] filmicrgb
  - [x] flip (orientation) (**draft** https://hackmd.io/HTTnG5xARxyo0hF0gJLS2Q)
  - [x] globaltonemap (**draft** https://hackmd.io/JikArtF0RT6l_jziqzyJvw)
- - [ ] graduatednd
+ - [x] graduatednd (**draft** https://hackmd.io/I3_bjdqdTrCf0pYQe_pQog)
  - [x] grain (**draft** https://hackmd.io/kEFwv9h9TZG9Pfi6yezZLg)
  - [x] hazeremoval (**draft** https://hackmd.io/zHU9g6RKTLGxLvjS4ifGNw)
  - [x] highlights (highlight reconstruction) (**draft** https://hackmd.io/UUQI4yKGS46EG3CNWwtzEg)
