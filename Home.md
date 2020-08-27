@@ -23,7 +23,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] clipping (crop & rotate)
  - [x] colisa (contrast brightness saturation) (**draft** https://hackmd.io/KStyqr5TSGeNDlJRI8lSbA)
  - [ ] colorbalance
- - [ ] colorchecker (color look up table)
+ - [x] colorchecker (color look up table) (**draft** https://hackmd.io/T2s30pwFS_S86mg4lz7rXg)
  - [x] colorcontrast (**draft** https://hackmd.io/KEz-4VvdTQCYEMWbwOZP2g)
  - [ ] colorcorrection
  - [x] colorin (input color profile) (**draft needs some section links** https://hackmd.io/XiihDmAmT5uqryWLsJA83w)
