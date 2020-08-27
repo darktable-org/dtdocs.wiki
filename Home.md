@@ -33,7 +33,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] colorreconstruction (**draft** https://hackmd.io/TGpMrO7gQgGq1WZfQo92Eg)
  - [ ] colorzones
  - [x] defringe (**draft** https://hackmd.io/UxvqVy2pTzGlXS7ODfH04w)
- - [ ] demosaic
+ - [ ] demosaic **@elstoc WIP**
  - [ ] denoiseprofile
  - [ ] dither
  - [x] exposure (**draft** https://hackmd.io/VG7UoK2gRaGSr1-CrRz5DA)
