@@ -28,7 +28,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] colorcorrection (**draft** https://hackmd.io/te605ZFiQD-dE2Go_DE5_g)
  - [x] colorin (input color profile) (**draft needs some section links** https://hackmd.io/XiihDmAmT5uqryWLsJA83w)
  - [x] colorize (**draft** https://hackmd.io/WWGmMGA5Tb-VSv3o01a3IQ)
- - [ ] colormapping
+ - [x] colormapping (**draft** https://hackmd.io/FCRUnGTzRsaQdSCLHALeVw)
  - [x] colorout (output color profile) (**draft needs some section links** https://hackmd.io/dGSnffPeQ1mN_NnEQ_EwDA)
  - [ ] colorreconstruction
  - [ ] colorzones
