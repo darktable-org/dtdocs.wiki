@@ -37,7 +37,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] denoiseprofile
  - [ ] dither
  - [x] exposure (**draft** https://hackmd.io/VG7UoK2gRaGSr1-CrRz5DA)
- - [ ] filmic (deprecated)
+ - [x] ~~filmic (deprecated)~~
  - [ ] filmicrgb
  - [x] flip (orientation) (**draft** https://hackmd.io/HTTnG5xARxyo0hF0gJLS2Q)
  - [x] globaltonemap (**draft** https://hackmd.io/JikArtF0RT6l_jziqzyJvw)
