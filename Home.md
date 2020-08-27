@@ -13,7 +13,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] ashift (perspective correction)
  - [ ] atrous (contrast equalizer)
  - [x] basecurve (**draft** https://hackmd.io/j8nbNFVERGy2jZALbcFzfA)
- - [ ] basicadj _(has no current manual section)_
+ - [ ] basicadj _(no current documentation)_
  - [ ] bilat (local contrast)
  - [x] bilateral (denoise bilateral filter) (**draft** https://hackmd.io/NWySSvt1ToeqNgjqpEKmOw)
  - [x] bloom (**draft but uses some undefined words** https://hackmd.io/YoiZY9WcRd62tg2qXA8Bbg)
@@ -63,8 +63,8 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] rawdenoise (**draft** https://hackmd.io/DPN49BfYQUme7qDX8a6EBQ)
  - [x] relight (fill light) (**draft** https://hackmd.io/66hL0eh7RjaE3EeCpQejPg)
  - [ ] retouch
- - [ ] rgbcurve
- - [ ] rgblevels
+ - [ ] rgbcurve _(no current documentation)_
+ - [ ] rgblevels _(no current documentation)_
  - [x] rotatepixels (**draft** https://hackmd.io/0PqvU1ckQ8ihC_IVpMLhbA)
  - [x] scalepixels (**draft** https://hackmd.io/N2T5R0H_RS2MtDdKwCmvLg)
  - [ ] shadhi (shadows & highlights)
@@ -74,7 +74,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] spots
  - [x] temperature (white balance) (**draft** https://hackmd.io/zhZ4qukbRbeYVcGA7jR8uA)
  - [ ] tonecurve
- - [ ] toneequal
+ - [ ] toneequal _(no current documentation)_
  - [x] tonemap (**draft** https://hackmd.io/rcBpEtejR1GzBHg6u3tb3Q)
  - [x] velvia (**draft but I've reversed some logic from the manual and it needs checking** https://hackmd.io/9y56PDaeQcyHuBrnpCf1zw)
  - [x] vibrance (**draft** https://hackmd.io/CygmlQ4JSuy8lRnBt0wEeg)
