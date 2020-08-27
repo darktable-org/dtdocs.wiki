@@ -75,7 +75,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] temperature (white balance) (**draft** https://hackmd.io/zhZ4qukbRbeYVcGA7jR8uA)
  - [ ] tonecurve
  - [ ] toneequal
- - [ ] tonemap
+ - [x] tonemap (**draft** https://hackmd.io/rcBpEtejR1GzBHg6u3tb3Q)
  - [x] velvia (**draft but I've reversed some logic from the manual and it needs checking** https://hackmd.io/9y56PDaeQcyHuBrnpCf1zw)
  - [x] vibrance (**draft** https://hackmd.io/CygmlQ4JSuy8lRnBt0wEeg)
  - [ ] vignette
