@@ -52,7 +52,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] levels
  - [ ] liquify
  - [x] lowlight (**draft** https://hackmd.io/1wdtHW3GTsis0nKWvaiXyQ)
- - [ ] lowpass
+ - [x] lowpass (**draft** https://hackmd.io/Qhz2GvSvTBKDws_AEsvaGg)
  - [x] lut3d (**draft** https://hackmd.io/BVootZPvQPe5ppC75sSRgw)
  - [ ] mask_manager (is this really an iop - is it different from the lib module?)
  - [x] monochrome (**draft but what does the highlights slider do?** https://hackmd.io/abHRojqkQd-IgZDP9L29mw)
