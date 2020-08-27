@@ -15,7 +15,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] basecurve
  - [ ] basicadj 
  - [ ] bilat (local contrast)
- - [ ] bilateral (denoise bilateral filter)
+ - [x] bilateral (denoise bilateral filter) (**draft** https://hackmd.io/NWySSvt1ToeqNgjqpEKmOw)
  - [x] bloom (**draft but uses some undefined words** https://hackmd.io/YoiZY9WcRd62tg2qXA8Bbg)
  - [ ] borders (framing)
  - [x] cacorrect (chromatic aberrations) (**draft** https://hackmd.io/DPyMvvOLTAiAAuEGiWYjeQ)
