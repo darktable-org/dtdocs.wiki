@@ -60,7 +60,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] nlmeans (denoise non-local means) (**draft** https://hackmd.io/4swjaj4_Tiy1wjI1p1v7XQ)
  - [x] profile_gamma (unbreak input profile) (**draft** https://hackmd.io/XXLOc2ewQ025rJhg-wdcpg)
  - [x] rawprepare (raw black/white point) (**draft** https://hackmd.io/aixMUpNwSxyA3jCUIc2-Zg)
- - [ ] rawdenoise
+ - [x] rawdenoise (**draft** https://hackmd.io/DPN49BfYQUme7qDX8a6EBQ)
  - [x] relight (fill light) (**draft** https://hackmd.io/66hL0eh7RjaE3EeCpQejPg)
  - [ ] retouch
  - [ ] rgbcurve
