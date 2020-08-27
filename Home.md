@@ -65,7 +65,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] retouch
  - [ ] rgbcurve
  - [ ] rgblevels
- - [ ] rotatepixels
+ - [x] rotatepixels (**draft** https://hackmd.io/0PqvU1ckQ8ihC_IVpMLhbA)
  - [x] scalepixels (**draft** https://hackmd.io/N2T5R0H_RS2MtDdKwCmvLg)
  - [ ] shadhi (shadows & highlights)
  - [x] sharpen (**draft** https://hackmd.io/3rEf5HcZQnaV_nV4l4ktCw)
