@@ -68,7 +68,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] rotatepixels
  - [ ] scalepixels
  - [ ] shadhi (shadows & highlights)
- - [ ] sharpen
+ - [x] sharpen (**draft** https://hackmd.io/3rEf5HcZQnaV_nV4l4ktCw)
  - [x] soften (**draft** https://hackmd.io/sT7Gm8pGSyWOFdKctOvUcA)
  - [x] splittoning (**draft** https://hackmd.io/SUJjmKGnQqKLW-JGdsfzbA)
  - [ ] spots
