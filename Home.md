@@ -17,7 +17,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] bilat (local contrast)
  - [x] bilateral (denoise bilateral filter) (**draft** https://hackmd.io/NWySSvt1ToeqNgjqpEKmOw)
  - [x] bloom (**draft but uses some undefined words** https://hackmd.io/YoiZY9WcRd62tg2qXA8Bbg)
- - [ ] borders (framing)
+ - [x] borders (framing) (**draft** https://hackmd.io/E0d9YzEKSvuHV5Pk51ddRg)
  - [x] cacorrect (chromatic aberrations) (**draft** https://hackmd.io/DPyMvvOLTAiAAuEGiWYjeQ)
  - [ ] channelmixer
  - [ ] clipping (crop & rotate)
