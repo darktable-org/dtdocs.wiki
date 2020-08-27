@@ -1,5 +1,3 @@
-### IOP Modules ToDo
-
 N.B. keep the case the same as the gui (most controls and module names are all lower-case)
 
 The draft article for exposure might be a good guide as to what is needed.
