@@ -77,7 +77,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] toneequal
  - [ ] tonemap
  - [x] velvia (**draft but I've reversed some logic from the manual and it needs checking** https://hackmd.io/9y56PDaeQcyHuBrnpCf1zw)
- - [ ] vibrance
+ - [x] vibrance (**draft** https://hackmd.io/CygmlQ4JSuy8lRnBt0wEeg)
  - [ ] vignette
  - [ ] watermark
  - [ ] zonesystem
