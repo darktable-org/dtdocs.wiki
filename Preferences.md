@@ -11,6 +11,6 @@ A ToDo list for documenting the revised preferences dialog
 - [ ] cpu / gpu / memory
 - [ ] storage
 - [ ] miscellaneous
-- [ ] shortcuts
+- [x] shortcuts (**draft** https://hackmd.io/e0iJH9iCQiWxP22lk03szA)
 - [ ] presets
 - [ ] lua options
