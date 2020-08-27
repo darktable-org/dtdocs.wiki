@@ -55,7 +55,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] lowpass
  - [ ] lut3d
  - [ ] mask_manager (is this really an iop - is it different from the lib module?)
- - [ ] monochrome
+ - [x] monochrome (**draft but what does the highlights slider do?** https://hackmd.io/abHRojqkQd-IgZDP9L29mw)
  - [ ] negadoctor
  - [ ] nlmeans (denoise nl means)
  - [x] profile_gamma (unbreak input profile) (**draft** https://hackmd.io/XXLOc2ewQ025rJhg-wdcpg)
