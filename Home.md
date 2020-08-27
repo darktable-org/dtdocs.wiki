@@ -45,7 +45,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] grain (**draft** https://hackmd.io/kEFwv9h9TZG9Pfi6yezZLg)
  - [x] hazeremoval (**draft** https://hackmd.io/zHU9g6RKTLGxLvjS4ifGNw)
  - [x] highlights (highlight reconstruction) (**draft** https://hackmd.io/UUQI4yKGS46EG3CNWwtzEg)
- - [ ] highpass
+ - [x] highpass (**draft** https://hackmd.io/1GOlYdl3SqS3_7ZiObuCQA)
  - [x] hotpixels (**draft** https://hackmd.io/Vns8MQ-JT9WUSmtfi5xXbw)
  - [x] invert (**draft** https://hackmd.io/dBsjfwPISEK52xqOjBARPg)
  - [ ] lens
