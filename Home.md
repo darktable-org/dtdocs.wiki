@@ -58,7 +58,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [ ] monochrome
  - [ ] negadoctor
  - [ ] nlmeans (denoise nl means)
- - [ ] profile_gamma (unbreak input profile)
+ - [x] profile_gamma (unbreak input profile) (**draft** https://hackmd.io/XXLOc2ewQ025rJhg-wdcpg)
  - [x] rawprepare (raw black/white point) (**draft** https://hackmd.io/aixMUpNwSxyA3jCUIc2-Zg)
  - [ ] rawdenoise
  - [x] relight (fill light) (**draft** https://hackmd.io/66hL0eh7RjaE3EeCpQejPg)
