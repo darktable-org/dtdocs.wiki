@@ -56,7 +56,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] lut3d (**draft** https://hackmd.io/BVootZPvQPe5ppC75sSRgw)
  - [x] ~~mask_manager (not strictly an iop - handle separately)~~
  - [x] monochrome (**draft but what does the highlights slider do?** https://hackmd.io/abHRojqkQd-IgZDP9L29mw)
- - [ ] negadoctor
+ - [ ] negadoctor _(no current documentation)_
  - [x] nlmeans (denoise non-local means) (**draft** https://hackmd.io/4swjaj4_Tiy1wjI1p1v7XQ)
  - [x] profile_gamma (unbreak input profile) (**draft** https://hackmd.io/XXLOc2ewQ025rJhg-wdcpg)
  - [x] rawprepare (raw black/white point) (**draft** https://hackmd.io/aixMUpNwSxyA3jCUIc2-Zg)
