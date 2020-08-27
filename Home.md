@@ -12,7 +12,7 @@ The draft article for exposure might be a good guide as to what is needed.
 
  - [ ] ashift (perspective correction)
  - [ ] atrous (contrast equalizer)
- - [ ] basecurve **@elstoc WIP**
+ - [x] basecurve (**draft** https://hackmd.io/j8nbNFVERGy2jZALbcFzfA)
  - [ ] basicadj 
  - [ ] bilat (local contrast)
  - [x] bilateral (denoise bilateral filter) (**draft** https://hackmd.io/NWySSvt1ToeqNgjqpEKmOw)
