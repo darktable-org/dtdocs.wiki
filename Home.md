@@ -30,7 +30,7 @@ The draft article for exposure might be a good guide as to what is needed.
  - [x] colorize (**draft** https://hackmd.io/WWGmMGA5Tb-VSv3o01a3IQ)
  - [x] colormapping (**draft** https://hackmd.io/FCRUnGTzRsaQdSCLHALeVw)
  - [x] colorout (output color profile) (**draft needs some section links** https://hackmd.io/dGSnffPeQ1mN_NnEQ_EwDA)
- - [ ] colorreconstruction
+ - [x] colorreconstruction (**draft** https://hackmd.io/TGpMrO7gQgGq1WZfQo92Eg)
  - [ ] colorzones
  - [x] defringe (**draft** https://hackmd.io/UxvqVy2pTzGlXS7ODfH04w)
  - [ ] demosaic
