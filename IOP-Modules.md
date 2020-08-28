@@ -2,9 +2,11 @@ A ToDo list for documenting darkroom IOP modules.
 
 A tentative template for documenting individual imageop modules is here: https://hackmd.io/o-luw7fkS6KV7c2E3cvlNQ
 
-N.B. keep the case the same as the gui (most controls and module names are all lower-case)
+Most of the draft module sections do not currently have any tags added to them. It might be worth working up a list of tags to use before we start adding them. 
 
-For now, the draft article for exposure might be a good guide as to what is needed.
+Also we should come up with some consistent guides for including images. Many of the remaining undocumented modules would benefit from images to help explain how they work.
+
+_N.B. keep the case the same as the gui (most controls and module names are all lower-case)_
 
  - [ ] ashift (perspective correction)
  - [ ] atrous (contrast equalizer)
