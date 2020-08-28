@@ -45,7 +45,7 @@ For now, the draft article for exposure might be a good guide as to what is need
  - [x] hotpixels (**draft** https://hackmd.io/Vns8MQ-JT9WUSmtfi5xXbw)
  - [x] invert (**draft** https://hackmd.io/dBsjfwPISEK52xqOjBARPg)
  - [x] lens (**draft** https://hackmd.io/z_xGHJSXSJmeUZyHQKYs4A)
- - [ ] levels
+ - [x] levels (**draft** https://hackmd.io/hbtEfWO1S2iifw7vAAmnAg)
  - [ ] liquify
  - [x] lowlight (**draft** https://hackmd.io/1wdtHW3GTsis0nKWvaiXyQ)
  - [x] lowpass (**draft** https://hackmd.io/Qhz2GvSvTBKDws_AEsvaGg)
