@@ -18,7 +18,7 @@ For now, the draft article for exposure might be a good guide as to what is need
  - [ ] channelmixer
  - [ ] clipping (crop & rotate)
  - [x] colisa (contrast brightness saturation) (**draft** https://hackmd.io/KStyqr5TSGeNDlJRI8lSbA)
- - [x] colorbalance (**draft - some rewording done and it's a really useful writeup but I wonder if it might need slight de-geeking** https://hackmd.io/twPEZqr9TYKHu_VwmxJnNA?both)
+ - [x] colorbalance (**draft** - some rewording done and it's a really useful writeup but it could perhaps do with some slight de-geekifying https://hackmd.io/twPEZqr9TYKHu_VwmxJnNA?both)
  - [x] colorchecker (color look up table) (**draft** https://hackmd.io/T2s30pwFS_S86mg4lz7rXg)
  - [x] colorcontrast (**draft** https://hackmd.io/KEz-4VvdTQCYEMWbwOZP2g)
  - [x] colorcorrection (**draft** https://hackmd.io/te605ZFiQD-dE2Go_DE5_g)
