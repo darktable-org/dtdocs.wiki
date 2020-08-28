@@ -3,7 +3,7 @@ A ToDo list for documenting the revised preferences dialog
 - [ ] overview / introduction
 - [ ] general
 - [ ] import
-- [ ] lighttable (**WIP** https://hackmd.io/VxFoQ-R_SkuQhCdtGNK9Qw)
+- [x] lighttable (**draft** https://hackmd.io/VxFoQ-R_SkuQhCdtGNK9Qw)
 - [ ] darkroom
 - [ ] other views
 - [ ] processing
