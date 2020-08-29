@@ -10,7 +10,7 @@ A ToDo list for documenting the revised preferences dialog
 - [x] security (**draft** https://hackmd.io/w41Hgh3TSViiMoExj8oVDQ)
 - [x] cpu / gpu / memory (**draft** https://hackmd.io/pWtfoluzSB2BX5jjkhyZSg)
 - [x] storage (**draft** https://hackmd.io/Nja7eWL3RHWUp_zw8syGlw)
-- [ ] miscellaneous
+- [x] miscellaneous (**draft** https://hackmd.io/xP0MD5PoRKyX9aLUTa1rGg)
 - [x] shortcuts (**draft** https://hackmd.io/e0iJH9iCQiWxP22lk03szA)
 - [ ] presets
 - [ ] lua options
