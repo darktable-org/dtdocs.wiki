@@ -1,7 +1,7 @@
 A ToDo list for documenting the revised preferences dialog
 
 - [ ] overview / introduction
-- [ ] general
+- [x] general (**draft** https://hackmd.io/rvdBcDCaQrCoGVlZd3M-RQ)
 - [x] import (**draft** https://hackmd.io/TuvElLxzQQGz1Y94iCdb4Q)
 - [x] lighttable (**draft** https://hackmd.io/VxFoQ-R_SkuQhCdtGNK9Qw)
 - [x] darkroom (**draft** https://hackmd.io/TlWygdvcTeOhnJGF4Plsfg)
