@@ -22,7 +22,7 @@ Other darkroom panels (lib modules, mostly). Needs better structure
 - [ ] Snapshots
 - [ ] Duplicate Manager
 - [ ] Global Color Picker
-- [ ] Histogram
+- [ ] Histogram (this is not darkroom-only so maybe needs moving)
 - [ ] Module Groups Bar
 - [ ] More Modules
 
