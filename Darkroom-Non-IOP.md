@@ -4,7 +4,7 @@ Some of the following information (History, Mask Manager) is currently separated
 
 Understanding the pixelpipe and how modules work...
 
-- [ ] Pixel Pipe, Module Order (incl module order module) and the anatomy of a module (in-mask-op-blend-out)
+- [ ] Pixel Pipe, Module Order (incl module order module) and the anatomy of a module (in-op-mask-blend-out)
 - [ ] Multiple Instances
 - [ ] History Stack lib module
 - [ ] Module Interaction (incl bauhaus widgets) and Undo/Redo
