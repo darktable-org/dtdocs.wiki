@@ -5,7 +5,7 @@ A ToDo list for documenting the revised preferences dialog
 - [ ] import
 - [x] lighttable (**draft** https://hackmd.io/VxFoQ-R_SkuQhCdtGNK9Qw)
 - [x] darkroom (**draft** https://hackmd.io/TlWygdvcTeOhnJGF4Plsfg)
-- [ ] other views
+- [x] other views (**draft** https://hackmd.io/siTCUFTKSXO81e6wA8lR5g)
 - [x] processing (**draft** https://hackmd.io/BPLG4iRjT2qWoORPjwRvBA)
 - [ ] security
 - [x] cpu / gpu / memory (**draft** https://hackmd.io/pWtfoluzSB2BX5jjkhyZSg)
