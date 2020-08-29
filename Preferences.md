@@ -13,4 +13,4 @@ A ToDo list for documenting the revised preferences dialog
 - [x] miscellaneous (**draft** https://hackmd.io/xP0MD5PoRKyX9aLUTa1rGg)
 - [x] shortcuts (**draft** https://hackmd.io/e0iJH9iCQiWxP22lk03szA)
 - [x] presets (**draft** https://hackmd.io/ba63MclMRGWJ28TtDgQJrw)
-- [ ] lua options
+- [x] lua options (**draft** https://hackmd.io/lMgaSSxbRrO2FyxFeLg7xQ)
