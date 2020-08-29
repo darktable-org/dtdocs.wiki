@@ -1,0 +1,41 @@
+A ToDo list for darkroom non-IOP documentation required
+
+Some of the following information (History, Mask Manager) is currently separated into a 'darkroom panels' section but is better incorporated into a more complete guide.
+
+Understanding the pixelpipe and how modules work...
+
+- [ ] Pixel Pipe, Module Order (incl module order module)
+- [ ] Multiple Instances
+- [ ] History Stack lib module
+- [ ] Module Interaction (incl bauhaus widgets) and Undo/Redo
+- [ ] Presets
+- [ ] Blending
+- [ ] Masks (Drawn)
+- [ ] Masks (Parametric)
+- [ ] Masks (Drawn + Parametric)
+- [ ] Masks (Raster)
+- [ ] Mask Refinement (Feathering etc.)
+- [ ] Mask Manager incl Set Operators
+
+Other darkroom panels (lib modules, mostly). Needs better structure
+- [ ] Navigation preview and zooming
+- [ ] Snapshots
+- [ ] Duplicate Manager
+- [ ] Global Color Picker
+- [ ] Histogram
+- [ ] Module Groups Bar
+- [ ] More Modules
+
+More misc stuff
+- [ ] Image infos
+- [ ] Bottom Panel presets/styles
+- [ ] Over/Underexposed warnings
+- [ ] Raw Over/Underexposed warnings
+- [ ] Soft Proof
+- [ ] Gamut Check
+- [ ] Filmstrip
+- [ ] Overlay Colors
+- [ ] Focus peaking (possibly belongs somewhere else)
+
+
+- [ ] Color Management is currently in the 'darkroom section' but needs to be moved
