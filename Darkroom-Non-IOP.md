@@ -37,5 +37,5 @@ More misc stuff
 - [ ] Overlay Colors
 - [ ] Focus peaking (possibly belongs somewhere else)
 
-
+Color Management
 - [ ] Color Management is currently in the 'darkroom section' but needs to be moved
