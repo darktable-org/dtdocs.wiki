@@ -8,7 +8,7 @@ A ToDo list for documenting the revised preferences dialog
 - [ ] other views
 - [ ] processing
 - [ ] security
-- [ ] cpu / gpu / memory
+- [x] cpu / gpu / memory (**draft** https://hackmd.io/pWtfoluzSB2BX5jjkhyZSg)
 - [ ] storage
 - [ ] miscellaneous
 - [x] shortcuts (**draft** https://hackmd.io/e0iJH9iCQiWxP22lk03szA)
