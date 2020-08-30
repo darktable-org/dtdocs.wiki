@@ -4,8 +4,8 @@ Some of the following information (History, Mask Manager) is currently separated
 
 Understanding the pixelpipe and how modules work...
 
-- [ ] The Anatomy of a Module (new section) (**draft** https://hackmd.io/6EazQ8NMReC1BAL2RDq4ig)
-- [ ] Pixel Pipe and Module Order (incl module order module) **@elstoc will do this next** 
+- [x] The Anatomy of a Module (new section) (**draft** https://hackmd.io/6EazQ8NMReC1BAL2RDq4ig)
+- [x] Pixel Pipe and Module Order (incl module order module) (**very draft** https://hackmd.io/eSBGiuwUTwaKIoEMtNp5vQ) 
 - [ ] Multiple Instances
 - [ ] History Stack lib module
 - [ ] Module Interaction (incl bauhaus widgets) and Undo/Redo
