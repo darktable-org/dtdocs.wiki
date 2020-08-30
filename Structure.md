@@ -11,6 +11,7 @@
    1. Darkroom Library Module Panels ([Darkroom-Non-IOP](../Darkroom-Non-IOP))
    1. Other Darkroom Functionality (bottom panel buttons mostly) ([Darkroom-Non-IOP](../Darkroom-Non-IOP))
 1. (NEW SECTION) Advanced Usage and Tutorials
+1. Digital Asset Management incl. Tagging and Metadata (extracted from lighttable section)
 1. Tethering
 1. Map
 1. Slideshow
@@ -23,4 +24,5 @@
    1. OpenCL
    1. Using darktable-chart
    1. Program Invocation (from current overview section)
+   1. Variables (for input, file name creation, infos lines etc.)
 
