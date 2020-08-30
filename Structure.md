@@ -15,7 +15,7 @@
 1. Map
 1. Slideshow
 1. Print
-1. Preferences & Settings
+1. Preferences & Settings ([Preferences](../Preferences))
 1. Scripting With Lua
 1. Special Topics
    1. Color Management (from current darkroom section)
