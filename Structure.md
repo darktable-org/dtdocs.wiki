@@ -22,4 +22,5 @@
    1. Memory
    1. OpenCL
    1. Using darktable-chart
+   1. Program Invocation (from current overview section)
 
