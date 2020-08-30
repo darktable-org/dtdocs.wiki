@@ -6,7 +6,7 @@
    1. Lighttable Modes
    1. Lighttable Module Panels
 1. Darkroom
-   1. Image Operations and Pixelpipe (incl blending, masks etc.) (([Darkroom-Non-IOP](../Darkroom-Non-IOP))
+   1. Image Operations and Pixelpipe (incl blending, masks etc.) ([Darkroom-Non-IOP](../Darkroom-Non-IOP))
    1. Image Operations Modules Reference ([IOP-Modules](../IOP-Modules))
    1. Darkroom Library Module Panels ([Darkroom-Non-IOP](../Darkroom-Non-IOP))
    1. Other Darkroom Functionality (bottom panel buttons mostly) ([Darkroom-Non-IOP](../Darkroom-Non-IOP))
