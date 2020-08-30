@@ -1,6 +1,6 @@
 1. Overview
    1. User Interface
-   1. Basic Workflow
+   1. Basic Workflow (based on some of the scene-referred tutorials on discuss.pixls.us)
 1. Lighttable
    1. Overview & Concepts
    1. Lighttable Modes
