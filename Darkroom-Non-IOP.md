@@ -9,8 +9,8 @@ Understanding the pixelpipe and how modules work...
 - [x] History Stack (concept and module/panel) (**draft** https://hackmd.io/CD6NxNQaTJuVWOC2pHji-A)
 - [ ] Undo / Redo
 
-Interacting with modules (gui)
-- [x] Module Headers (overview of interacting with module headers)
+Interacting with image operation modules (gui)
+- [x] Module Header (overview of interacting with module headers)
 - [x] Multiple Instances (**draft** https://hackmd.io/H1P1aFX_TUSV5xXckWAqoA)
 - [ ] Presets
 - [ ] Module Controls (incl bauhaus widgets)
