@@ -6,10 +6,12 @@ Understanding the pixelpipe and how modules work...
 
 - [x] The Anatomy of a Module (new section) (**draft** https://hackmd.io/6EazQ8NMReC1BAL2RDq4ig)
 - [x] Pixel Pipe and Module Order (incl module order module) (**very draft** https://hackmd.io/eSBGiuwUTwaKIoEMtNp5vQ) 
-- [x] Multiple Instances perhaps needs some detail moving to the 'module interaction' section (**draft** https://hackmd.io/H1P1aFX_TUSV5xXckWAqoA)
-- [x] History Stack darkroom module/panel (**draft** https://hackmd.io/CD6NxNQaTJuVWOC2pHji-A)
-- [ ] Module Interaction (incl bauhaus widgets) and Undo/Redo
+- [x] History Stack (concept and module/panel) (**draft** https://hackmd.io/CD6NxNQaTJuVWOC2pHji-A)
+- [x] Module Headers (overview of interacting with module headers)
+- [x] Multiple Instances (**draft** https://hackmd.io/H1P1aFX_TUSV5xXckWAqoA)
 - [ ] Presets
+- [ ] Module Controls (incl bauhaus widgets)
+- [ ] Undo / Redo
 - [ ] Blending
 - [ ] Masks (Drawn)
 - [ ] Masks (Parametric)
