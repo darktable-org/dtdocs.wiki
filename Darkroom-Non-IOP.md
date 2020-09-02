@@ -10,7 +10,7 @@ Understanding the pixelpipe and how modules work...
 - [x] Undo & Redo (**draft** https://hackmd.io/ku7c0YAJQw2GTA5ATqx89Q)
 
 Interacting with image operation modules (gui)
-- [ ] Module Header (overview of interacting with module headers) (**WIP** https://hackmd.io/X0m5dkulTly-0RsyAgbqIQ)
+- [x] Module Header (**draft** https://hackmd.io/X0m5dkulTly-0RsyAgbqIQ)
 - [x] Multiple Instances (**draft** https://hackmd.io/H1P1aFX_TUSV5xXckWAqoA)
 - [ ] Presets
 - [ ] Module Controls (incl bauhaus widgets)
