@@ -12,7 +12,7 @@ Understanding the pixelpipe and how modules work...
 Interacting with image operation modules (gui)
 - [x] Module Header (**draft** https://hackmd.io/X0m5dkulTly-0RsyAgbqIQ)
 - [x] Multiple Instances (**draft** https://hackmd.io/H1P1aFX_TUSV5xXckWAqoA)
-- [ ] Presets
+- [x] Presets (**draft** https://hackmd.io/ni_rttTkRCuEh3vIoH6MJQ)
 - [ ] Module Controls (bauhaus widgets)
 - [ ] Blending
 - [ ] Masks (Drawn)
