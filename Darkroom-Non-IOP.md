@@ -13,7 +13,7 @@ Interacting with image operation modules (gui)
 - [x] Module Header (**draft** https://hackmd.io/X0m5dkulTly-0RsyAgbqIQ)
 - [x] Multiple Instances (**draft** https://hackmd.io/H1P1aFX_TUSV5xXckWAqoA)
 - [ ] Presets
-- [ ] Module Controls (incl bauhaus widgets)
+- [ ] Module Controls (bauhaus widgets)
 - [ ] Blending
 - [ ] Masks (Drawn)
 - [ ] Masks (Parametric)
