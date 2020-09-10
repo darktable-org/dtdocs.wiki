@@ -1,6 +1,10 @@
 1. Overview
    1. User Interface
    1. Basic Workflow (based on some of the scene-referred tutorials on discuss.pixls.us)
+        1. Import images - rate images - tag images
+        1. Editing an image - Scene referred workflow
+        1. Editing an image - Display referred workflow
+        1. Exporting images - choosing metatdata - uploading to special destinations
 1. Lighttable
    1. Overview & Concepts
    1. Lighttable Modes
