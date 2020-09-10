@@ -6,7 +6,8 @@
         1. Editing an image - Display referred workflow
         1. Exporting images - choosing metatdata - uploading to special destinations
 1. Digital Asset Management & The Lighttable
-   1. Overview & Layout (with links to Utility Module sections)
+   1. Overview 
+   1. Lighttable View Layout (with links to Utility Module sections)
    1. Modes
       1. Filemanager
       1. Zoomable Lighttable
@@ -23,18 +24,35 @@
       1. Local copies
       1. Undo/redo
 1. Image Processing in The Darkroom
-   1. Layout (with links to Utility Module sections)
+   1. Overview
+   1. Darkroom View Layout (Overview with links to Utility Module sections)
    1. Concepts
-      1. Image Operations and Pixelpipe (incl blending, masks etc.) ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
+      1. Processing Modules and The Pixelpipe ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
+      1. Interacting with Modules ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
+      1. Masking and Blending ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
 1. Tethering
+   1. Overview
+   1. Tethering View Layout
+   1. Examples (?)
+   1. Troubleshooting
 1. Map
+   1. Overview
+   1. Map View Layout
 1. Slideshow
+   1. Overview
+   1. Usage
 1. Print
+   1. Overview
+   1. Usage
 1. (NEW) Advanced Usage and Tutorials
 1. (NEW) Processing Modules (A reference for all IOP modules) ([IOP-Modules](../IOP-Modules))
+   1. Some grouping?
+   1. ...
 1. (NEW) Utility Modules (A reference for all non-IOP modules)
+   1. Some grouping (though need to consider modules that are shared with multiple views)?
+   1. ...
 1. Preferences & Settings ([Preferences](../Preferences))
-1. Scripting With Lua
+1. Scripting With Lua (straight copy?)
 1. Special Topics
    1. Color Management (from current darkroom section)
    1. Memory
