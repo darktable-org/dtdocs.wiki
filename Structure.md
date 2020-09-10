@@ -19,9 +19,9 @@
 1. Map
 1. Slideshow
 1. Print
-1. (NEW SECTION) Advanced Usage and Tutorials
-1. Processing Modules (A reference for all IOP modules) ([IOP-Modules](../IOP-Modules))
-1. Utility Modules (A reference for all non-IOP modules)
+1. (NEW) Advanced Usage and Tutorials
+1. (NEW) Processing Modules (A reference for all IOP modules) ([IOP-Modules](../IOP-Modules))
+1. (NEW) Utility Modules (A reference for all non-IOP modules)
 1. Preferences & Settings ([Preferences](../Preferences))
 1. Scripting With Lua
 1. Special Topics
