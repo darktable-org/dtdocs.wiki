@@ -26,10 +26,9 @@
 1. Image Processing in The Darkroom
    1. Overview
    1. Darkroom View Layout (Overview with links to Utility Module sections)
-   1. Concepts
-      1. Processing Modules and The Pixelpipe ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
-      1. Interacting with Modules ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
-      1. Masking and Blending ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
+   1. Processing Modules and The Pixelpipe ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
+   1. Interacting with Modules ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
+   1. Masking and Blending ([Darkroom-Non-IOP](./Darkroom-Non-IOP))
 1. Tethering
    1. Overview
    1. Tethering View Layout
