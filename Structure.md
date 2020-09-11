@@ -50,7 +50,7 @@
 1. (NEW) Utility Modules (A reference for all non-IOP modules)
    1. Some grouping (though need to consider modules that are shared with multiple views)?
    1. ...
-1. Preferences & Settings ([Preferences](../Preferences))
+1. [Preferences & Settings](Preferences-and-Settings)
 1. Scripting With Lua (straight copy?)
 1. Special Topics
    1. Color Management (from current darkroom section)
