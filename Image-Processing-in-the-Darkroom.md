@@ -1,8 +1,6 @@
-A ToDo list for darkroom non-IOP documentation required
+A ToDo list for the 'Darkroom' section of the user manual
 
-Some of the following information (History, Mask Manager) is currently separated into a 'darkroom panels' section but is better incorporated into a more complete guide.
-
-The first three sections are the most important here and will take some iterations to get right.
+This is still very WIP and much of this section is a rewrite from the current manual
 
 Overview
  - [ ] Overview
