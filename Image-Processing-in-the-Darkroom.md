@@ -21,7 +21,7 @@ Interacting with Modules
 - [x] Module Controls (bauhaus widgets) (**draft** https://hackmd.io/jK5JRLOzT_S4eSAlIB8F0w)
 
 Masking and Blending (**@elstoc working on these sections next**)
-- [ ] Masking Module Output (Overview)
+- [ ] Masking Module Output (Overview) (**WIP** https://hackmd.io/PJ0Zko7GSx6PY3H7XIk2Pg)
    - [ ] Masks (Drawn)
    - [ ] Masks (Parametric)
    - [ ] Masks (Drawn + Parametric)
