@@ -1,12 +1,12 @@
 A ToDo list for the 'Darkroom' section of the user manual
 
-This is still very WIP and much of this section is a rewrite from the current manual
+This is still very WIP and much of this section has been significantly rewritten and/or reordered. This section is quite verbose but it's trying to get across complicated concepts and I don't think that can be avoided. Hopefully the structure/order helps a bit with that.
 
 Overview
- - [ ] Overview
+- [ ] Overview
 
 Darkroom View Layout
- - [ ] Darkroom View Layout
+- [ ] Darkroom View Layout
 
 Processing Modules and the Pixelpipe
 - [x] The Anatomy of a Module (new section) (**draft** https://hackmd.io/6EazQ8NMReC1BAL2RDq4ig)
