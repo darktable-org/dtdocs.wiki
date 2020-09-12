@@ -1,33 +1,39 @@
 A reference for all non-IOP modules. Those modules that are specific to a single view are grouped together, with a separate section for shared modules.
 
-- [ ] history stack (lighttable)
-- [ ] export selected (lighttable)
-- [ ] geotagging (lighttable)
-- [ ] selected image(s) (lighttable)
-- [ ] import (lighttable)
-- [ ] select (lighttable)
-- [ ] styles (lighttable)
+Lighttable
+- [ ] history stack
+- [ ] export selected
+- [ ] geotagging
+- [ ] selected image(s)
+- [ ] import
+- [ ] select
+- [ ] styles
 
-- [ ] tools/image_infos (darkroom)
-- [ ] color picker (darkroom)
-- [ ] duplicate (darkroom)
-- [ ] history (darkroom)
-- [ ] module order (darkroom)
-- [ ] mask manager (darkroom)
-- [ ] module groups (darkroom)
-- [ ] more modules (darkroom)
-- [ ] navigation (darkroom)
-- [ ] snapshots (darkroom)
+Darkroom
+- [ ] tools/image_infos
+- [ ] color picker
+- [ ] duplicate
+- [ ] history
+- [ ] module order
+- [ ] mask manager
+- [ ] module groups
+- [ ] more modules
+- [ ] navigation
+- [ ] snapshots
 
-- [ ] camera settings (tethering)
-- [ ] live view (tethering)
-- [ ] session (tethering)
+Tethering
+- [ ] camera settings
+- [ ] live view
+- [ ] session
 
-- [ ] find location (map)
-- [ ] map settings (map)
+Map
+- [ ] find location
+- [ ] map settings
 
-- [ ] print settings (print)
+Print
+- [ ] print settings
 
+Misc
 - [ ] tools/colorlabels (lighttable, tethering)
 - [ ] tools/filmstrip (lighttable, darkroom, tethering, map, print)
 - [ ] tools/filter (all views)
