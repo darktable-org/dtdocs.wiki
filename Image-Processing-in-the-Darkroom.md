@@ -6,7 +6,7 @@ Overview
 - [ ] Overview
 
 Darkroom View Layout
-- [ ] Darkroom View Layout
+- [x] Darkroom View Layout (**draft** https://hackmd.io/ZHwRClpMROO-z29btoypDA)
 
 Processing Modules and the Pixelpipe
 - [x] The Anatomy of a Module (new section) (**draft** https://hackmd.io/6EazQ8NMReC1BAL2RDq4ig)
