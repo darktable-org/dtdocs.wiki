@@ -19,7 +19,7 @@ Darkroom
 - [ ] module groups
 - [ ] more modules
 - [x] navigation (**draft** https://hackmd.io/vnrMeH8TQ6e95smivOFdAw)
-- [ ] snapshots
+- [x] snapshots (**draft** https://hackmd.io/fC0RP201STKIrX0lxgQQ3g)
 
 Tethering
 - [ ] camera settings
