@@ -18,7 +18,7 @@ Darkroom
 - [x] mask manager (**draft** https://hackmd.io/iNW9jhKbQC2RXOUyn74nLQ)
 - [ ] module groups
 - [ ] more modules
-- [ ] navigation
+- [x] navigation (**draft** https://hackmd.io/vnrMeH8TQ6e95smivOFdAw)
 - [ ] snapshots
 
 Tethering
