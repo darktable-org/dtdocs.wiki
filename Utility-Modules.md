@@ -6,7 +6,7 @@ Lighttable
 - [ ] geotagging
 - [x] selected image(s) (**draft** https://hackmd.io/8Q3_LcDeQKSstDzlh5QTmQ)
 - [ ] import
-- [ ] select
+- [x] select (**draft** https://hackmd.io/KR4ooXLIQsq-TboOFHZcPQ)
 - [ ] styles
 
 Darkroom
