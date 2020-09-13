@@ -7,7 +7,7 @@ Lighttable
 - [x] selected image(s) (**draft** https://hackmd.io/8Q3_LcDeQKSstDzlh5QTmQ)
 - [x] import (**draft** https://hackmd.io/yhp9kyzzQBWnjaav-PFqxA)
 - [x] select (**draft** https://hackmd.io/KR4ooXLIQsq-TboOFHZcPQ)
-- [ ] styles
+- [x] styles (**draft** https://hackmd.io/HUajyZ5IQUGzyBXsNoAVfA)
 
 Darkroom
 - [ ] tools/image_infos
