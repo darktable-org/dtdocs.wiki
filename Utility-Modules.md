@@ -15,7 +15,7 @@ Darkroom
 - [ ] duplicate
 - [x] history (**draft** https://hackmd.io/0tKItcGdSgmPyaydbVJr0A)
 - [ ] module order
-- [ ] mask manager
+- [x] mask manager (**draft** https://hackmd.io/iNW9jhKbQC2RXOUyn74nLQ)
 - [ ] module groups
 - [ ] more modules
 - [ ] navigation
