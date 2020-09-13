@@ -1,7 +1,7 @@
 A reference for all non-IOP modules. Those modules that are specific to a single view are grouped together, with a separate section for shared modules.
 
 Lighttable
-- [ ] history stack
+- [x] history stack (**draft** https://hackmd.io/2DQ0-EzTQSq-3L9H-epSvQ)
 - [ ] export selected
 - [ ] geotagging
 - [ ] selected image(s)
