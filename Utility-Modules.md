@@ -13,7 +13,7 @@ Darkroom
 - [ ] tools/image_infos
 - [ ] color picker
 - [ ] duplicate
-- [ ] history
+- [x] history (**draft** https://hackmd.io/0tKItcGdSgmPyaydbVJr0A)
 - [ ] module order
 - [ ] mask manager
 - [ ] module groups
