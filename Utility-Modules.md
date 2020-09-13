@@ -5,7 +5,7 @@ Lighttable
 - [x] export selected (**draft** https://hackmd.io/HNB2gFHcRW6Dm3vI6BxVng)
 - [x] geotagging (**draft** https://hackmd.io/wgJXBk47TCORKU639VCkRA)
 - [x] selected image(s) (**draft** https://hackmd.io/8Q3_LcDeQKSstDzlh5QTmQ)
-- [ ] import
+- [x] import (**draft** https://hackmd.io/yhp9kyzzQBWnjaav-PFqxA)
 - [x] select (**draft** https://hackmd.io/KR4ooXLIQsq-TboOFHZcPQ)
 - [ ] styles
 
