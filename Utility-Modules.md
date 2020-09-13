@@ -17,7 +17,7 @@ Darkroom
 - [ ] module order
 - [x] mask manager (**draft** https://hackmd.io/iNW9jhKbQC2RXOUyn74nLQ)
 - [ ] module groups
-- [ ] more modules
+- [x] more modules (**draft** https://hackmd.io/YLDwACwBRb-i3cK_MjaFqQ)
 - [x] navigation (**draft** https://hackmd.io/vnrMeH8TQ6e95smivOFdAw)
 - [x] snapshots (**draft** https://hackmd.io/fC0RP201STKIrX0lxgQQ3g)
 
