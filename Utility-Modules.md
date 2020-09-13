@@ -2,7 +2,7 @@ A reference for all non-IOP modules. Those modules that are specific to a single
 
 Lighttable
 - [x] history stack (**draft** https://hackmd.io/2DQ0-EzTQSq-3L9H-epSvQ)
-- [ ] export selected
+- [x] export selected (**draft** https://hackmd.io/HNB2gFHcRW6Dm3vI6BxVng)
 - [ ] geotagging
 - [ ] selected image(s)
 - [ ] import
