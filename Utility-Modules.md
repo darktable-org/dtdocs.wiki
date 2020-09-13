@@ -10,7 +10,7 @@ Lighttable
 - [x] styles (**draft** https://hackmd.io/HUajyZ5IQUGzyBXsNoAVfA)
 
 Darkroom
-- [ ] tools/image_infos
+- [x] tools/image_infos (**draft** https://hackmd.io/rH8GJUpESWKcyYh2XuDBQw)
 - [x] global color picker (**draft** https://hackmd.io/Z1rDasqGSUqr7Wkv46P2BQ)
 - [x] duplicate manager (**draft** https://hackmd.io/bWnrsldRSwa4kuwItsNZLQ)
 - [x] history (**draft** https://hackmd.io/0tKItcGdSgmPyaydbVJr0A)
