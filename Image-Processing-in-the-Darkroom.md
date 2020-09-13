@@ -10,7 +10,7 @@ Darkroom View Layout
 
 Processing Modules and the Pixelpipe
 - [x] The Anatomy of a Module (new section) (**draft** https://hackmd.io/6EazQ8NMReC1BAL2RDq4ig)
-- [x] Pixel Pipe and Module Order (incl module order module - perhaps move this to module reference section) (**very draft** https://hackmd.io/eSBGiuwUTwaKIoEMtNp5vQ) 
+- [x] Pixel Pipe and Module Order (**draft** https://hackmd.io/eSBGiuwUTwaKIoEMtNp5vQ) 
 - [x] History Stack (concept) (**draft** https://hackmd.io/CD6NxNQaTJuVWOC2pHji-A)
 - [x] Undo & Redo (**draft** https://hackmd.io/ku7c0YAJQw2GTA5ATqx89Q)
 
