@@ -12,11 +12,11 @@ Lighttable
 Darkroom
 - [ ] tools/image_infos
 - [x] global color picker (**draft** https://hackmd.io/Z1rDasqGSUqr7Wkv46P2BQ)
-- [ ] duplicate
+- [x] duplicate manager (**draft** https://hackmd.io/bWnrsldRSwa4kuwItsNZLQ)
 - [x] history (**draft** https://hackmd.io/0tKItcGdSgmPyaydbVJr0A)
 - [ ] module order
 - [x] mask manager (**draft** https://hackmd.io/iNW9jhKbQC2RXOUyn74nLQ)
-- [ ] module groups
+- [ ] module groups (perhaps hold off on this until we see if https://github.com/darktable-org/darktable/pull/5322 is merged)
 - [x] more modules (**draft** https://hackmd.io/YLDwACwBRb-i3cK_MjaFqQ)
 - [x] navigation (**draft** https://hackmd.io/vnrMeH8TQ6e95smivOFdAw)
 - [x] snapshots (**draft** https://hackmd.io/fC0RP201STKIrX0lxgQQ3g)
