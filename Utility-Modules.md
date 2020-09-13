@@ -11,7 +11,7 @@ Lighttable
 
 Darkroom
 - [ ] tools/image_infos
-- [ ] color picker
+- [ ] global color picker (**WIP** https://hackmd.io/Z1rDasqGSUqr7Wkv46P2BQ)
 - [ ] duplicate
 - [x] history (**draft** https://hackmd.io/0tKItcGdSgmPyaydbVJr0A)
 - [ ] module order
