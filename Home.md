@@ -23,6 +23,8 @@ We can use a relative path link in markdown: `[Link text](link.md)`
 
 Yes, that sounds good. We should also no include the WM chrome, so the screenshots look OS agnostic
 
+[matt-maguire] Should also agree on which theme to use in screenshots (eg. "darktable" default, or "darktable-elegant-grey").
+
 ### We need to retain the ability to generate ebooks of the manual (preferably epub and pdf as a minimum) and agree how to do this (pandoc, presumably), ensuring it is compatible with the above decisions (structure, links and images are included correctly)
 
 the dita open toolkit can produce both PDF and ePub. You can see about using docker to build here: https://www.dita-ot.org/dev/topics/creating-docker-images.html
