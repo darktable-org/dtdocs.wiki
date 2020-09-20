@@ -49,4 +49,5 @@ Please indicate that you want to take ownership of something before working on i
 - [ ] `scripting-with-lua`
 - [ ] `guides-and-tutorials`
 - [ ] `special-topics/darktable-chart`
+- [ ] `special-topics/program-invocation` rewrite (@johnny-bit)
 - [ ] `special-topics/variables`
