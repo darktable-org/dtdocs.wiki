@@ -24,6 +24,7 @@ At the end of this we'll need a few reviews:
 Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary and only after the image link issue above is resolved)
+- [ ] `overview/supported-file-formats`
 - [ ] `overview/basic-workflow`
 - [ ] `lighttable/overview`
 - [ ] `darkroom/overview`
