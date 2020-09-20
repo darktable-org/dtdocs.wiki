@@ -9,6 +9,7 @@ Please indicate that you want to take ownership of something before working on i
 - [ ] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
 - [ ] PDF / epub creation guide @paperdigits
 - [ ] Translation workflow
+- [ ] Fix issue where internal links seem to be rendered surrounded by whitespace
 
 # Content
 
