@@ -4,6 +4,8 @@ Please indicate that you want to take ownership of something before working on i
 
 # General
 
+A few non-content-related things:
+
 - [ ] Style/Conventions guide
 - [ ] Fix hugo so that we can use proper relative links to image resources (similar to the `.md` fix) @paperdigits?
 - [ ] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
@@ -12,6 +14,14 @@ Please indicate that you want to take ownership of something before working on i
 - [ ] Fix issue where internal links seem to be rendered surrounded by whitespace
 
 # Content
+
+At the end of this we'll need a few reviews:
+
+- [ ] Where are images required (add them)
+- [ ] Copy edit: is this still in English
+- [ ] Tech edit: does this still reflect how darktable works
+
+Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary and only after the image link issue above is resolved)
 - [ ] `overview/basic-workflow`
