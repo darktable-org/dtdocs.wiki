@@ -17,7 +17,7 @@ A few non-content-related things:
 
 At the end of this we'll need a few reviews:
 
-- [ ] Where are images required (add them)
+- [ ] Where are images required? (add them)
 - [ ] Copy edit: is this still in English
 - [ ] Tech edit: does this still reflect how darktable works
 
