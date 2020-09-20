@@ -13,8 +13,7 @@ Please indicate that you want to take ownership of something before working on i
 # Content
 
 - [ ] Add images (only where absolutely necessary and only after the image link issue above is resolved)
-
-- [ ] Finish `overview/basic-workflow` section
+- [ ] `overview/basic-workflow`
 - [ ] `lighttable/overview`
 - [ ] `darkroom/overview`
 - [ ] `tethering`
