@@ -14,9 +14,9 @@ Please indicate that you want to take ownership of something before working on i
 
 [ ] Add images (only where absolutely necessary and only after the image link issue above is resolved)
 
-[ ] Finish `overview/basic-workflow` section
-[ ] `lighttable/overview`
-[ ] `darkroom/overview`
+- [ ] Finish `overview/basic-workflow` section
+- [ ] `lighttable/overview`
+- [ ] `darkroom/overview`
 [ ] `tethering`
 [ ] `map`
 [ ] `slideshow`
