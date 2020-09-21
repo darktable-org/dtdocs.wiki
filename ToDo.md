@@ -28,6 +28,7 @@ Sections to write/finish:
 - [ ] `overview/basic-workflow`
 - [ ] `lighttable/overview`
 - [ ] `darkroom/overview`
+- [ ] `darkroom/interacting-with-modules/search-and-group`
 - [ ] `tethering`
 - [ ] `map`
 - [ ] `slideshow`
