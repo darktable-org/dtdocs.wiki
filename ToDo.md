@@ -10,7 +10,7 @@ A few non-content-related things:
 - [ ] Fix hugo so that we can use proper relative links to image resources (similar to the `.md` fix) @paperdigits?
 - [ ] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
 - [ ] PDF / epub creation guide @paperdigits
-- [ ] Translation workflow
+- [ ] Translation workflow - We'll use Weblate: https://weblate.pixls.us @paperdigits needs to figure out exactly how it works.
 - [ ] Fix issue where internal links seem to be rendered surrounded by whitespace
 
 # Content
