@@ -11,7 +11,7 @@ A few non-content-related things:
 - [ ] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
 - [ ] PDF / epub creation guide @paperdigits
 - [ ] Translation workflow - We'll use Weblate: https://weblate.pixls.us @paperdigits needs to figure out exactly how it works.
-- [ ] Fix issue where internal links seem to be rendered surrounded by whitespace
+- [X] Fix issue where internal links seem to be rendered surrounded by whitespace
 
 # Content
 
