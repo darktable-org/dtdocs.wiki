@@ -25,6 +25,7 @@ Sections from the current user manual that are missing
 
 - [ ] 2.1.4 Full Preview
 - [ ] 2.3.4 Timeline
+- [ ] 2.3.6 Lua Scripts Installer
 
 Sections to write/finish:
 
