@@ -24,6 +24,7 @@ At the end of this we'll need a few reviews:
 Sections from the current user manual that are missing
 
 - [ ] 2.1.4 Full Preview
+- [ ] 2.3.4 Timeline
 
 Sections to write/finish:
 
