@@ -21,6 +21,10 @@ At the end of this we'll need a few reviews:
 - [ ] Copy edit: is this still in English
 - [ ] Tech edit: does this still reflect how darktable works
 
+Sections from the current user manual that are missing
+
+- [ ] 2.1.4 Full Preview
+
 Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary and only after the image link issue above is resolved)
