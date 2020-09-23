@@ -6,7 +6,7 @@ Please indicate that you want to take ownership of something before working on i
 
 A few non-content-related things:
 
-- [ ] Style/Conventions guide
+- [X] Style/Conventions guide (short & sweet-- added to the README)
 - [X] Fix hugo so that we can use proper relative links to image resources (similar to the `.md` fix) @paperdigits?
 - [ ] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
 - [ ] PDF / epub creation guide @paperdigits
