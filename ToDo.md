@@ -34,7 +34,7 @@ Sections to write/finish:
 - [ ] `overview/basic-workflow`
 - [ ] `lighttable/overview`
 - [ ] `darkroom/overview`
-- [ ] `darkroom/interacting-with-modules/search-and-group`
+- [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR)
 - [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
 - [ ] `tethering`
@@ -59,7 +59,7 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/tone-curve`
 - [ ] `module-reference/processing-modules/tone-equalizer`
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
-- [ ] `module-reference/utility-modules/darkroom/module-groups` (wait to see if new PR is merged)
+- [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
 - [ ] `module-reference/utility-modules/darkroom/module-order`
 - [ ] `module-reference/utility-modules/map/find-location`
 - [ ] `module-reference/utility-modules/map/map-settings`
