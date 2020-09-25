@@ -35,6 +35,8 @@ Sections to write/finish:
 - [ ] `lighttable/overview`
 - [ ] `darkroom/overview`
 - [ ] `darkroom/interacting-with-modules/search-and-group`
+- [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves
+- [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
 - [ ] `tethering`
 - [ ] `map`
 - [ ] `slideshow`
