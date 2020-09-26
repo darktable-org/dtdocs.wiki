@@ -73,4 +73,4 @@ Sections to write/finish:
 - [ ] `guides-and-tutorials`
 - [ ] `special-topics/darktable-chart`
 - [x] `special-topics/program-invocation` rewrite (@johnny-bit)
-- [ ] `special-topics/variables`
+- [x] `special-topics/variables`
