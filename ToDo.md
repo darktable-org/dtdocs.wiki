@@ -6,12 +6,9 @@ Please indicate that you want to take ownership of something before working on i
 
 A few non-content-related things:
 
-- [X] Style/Conventions guide (short & sweet-- added to the README)
-- [X] Fix hugo so that we can use proper relative links to image resources (similar to the `.md` fix) @paperdigits?
 - [ ] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
 - [ ] PDF / epub creation guide @paperdigits
 - [ ] Translation workflow - We'll use Weblate: https://weblate.pixls.us @paperdigits needs to figure out exactly how it works.
-- [X] Fix issue where internal links seem to be rendered surrounded by whitespace
 
 # Content
 
