@@ -40,7 +40,7 @@ Sections to write/finish:
 - [ ] `tethering`
 - [ ] `map`
 - [x] `slideshow`
-- [ ] `print`
+- [x] `print`
 - [ ] `module-reference/processing-modules/basic-adjustments`
 - [ ] `module-reference/processing-modules/channel-mixer`
 - [ ] `module-reference/processing-modules/color-zones`
