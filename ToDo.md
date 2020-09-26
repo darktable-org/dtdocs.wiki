@@ -31,17 +31,12 @@ Sections from the current user manual that are missing
 Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary)
-- [x] `overview/supported-file-formats`
 - [ ] `overview/basic-workflow`
-- [x] `lighttable/overview`
-- [x] `darkroom/overview`
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR)
 - [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
 - [ ] `tethering`
 - [ ] `map`
-- [x] `slideshow`
-- [x] `print`
 - [ ] `module-reference/processing-modules/basic-adjustments`
 - [ ] `module-reference/processing-modules/channel-mixer`
 - [ ] `module-reference/processing-modules/color-zones`
@@ -58,13 +53,11 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/rgb-levels` (pascal has already drafted for current manual)
 - [ ] `module-reference/processing-modules/spot-removal`
 - [ ] `module-reference/processing-modules/tone-curve`
-- [x] `module-reference/processing-modules/tone-equalizer`
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
 - [ ] `module-reference/utility-modules/darkroom/module-order`
 - [ ] `module-reference/utility-modules/map/find-location`
 - [ ] `module-reference/utility-modules/map/map-settings`
-- [x] `module-reference/utility-modules/print/print-settings`
 - [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates)
 - [ ] `module-reference/utility-modules/shared/tagging`
 - [ ] `module-reference/utility-modules/tethering/camera-settings`
@@ -73,5 +66,3 @@ Sections to write/finish:
 - [ ] `scripting-with-lua` **@elstoc working on this next**
 - [ ] `guides-and-tutorials`
 - [ ] `special-topics/darktable-chart`
-- [x] `special-topics/program-invocation` rewrite (@johnny-bit)
-- [x] `special-topics/variables`
