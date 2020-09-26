@@ -26,6 +26,7 @@ Sections from the current user manual that are missing
 - [ ] 2.1.4 Full Preview
 - [ ] 2.3.4 Timeline
 - [ ] 2.3.6 Lua Scripts Installer
+- [ ] Lua API manual is currently built separately - should that be out of scope here (for now)?
 
 Sections to write/finish:
 
@@ -69,7 +70,7 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/tethering/camera-settings`
 - [ ] `module-reference/utility-modules/tethering/live-view`
 - [ ] `module-reference/utility-modules/tethering/session`
-- [ ] `scripting-with-lua`
+- [ ] `scripting-with-lua` ** @elstoc working on this next **
 - [ ] `guides-and-tutorials`
 - [ ] `special-topics/darktable-chart`
 - [x] `special-topics/program-invocation` rewrite (@johnny-bit)
