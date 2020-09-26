@@ -30,7 +30,7 @@ Sections from the current user manual that are missing
 Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary and only after the image link issue above is resolved)
-- [ ] `overview/supported-file-formats`
+- [x] `overview/supported-file-formats`
 - [ ] `overview/basic-workflow`
 - [ ] `lighttable/overview`
 - [ ] `darkroom/overview`
