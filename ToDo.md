@@ -33,7 +33,7 @@ Sections to write/finish:
 - [x] `overview/supported-file-formats`
 - [ ] `overview/basic-workflow`
 - [x] `lighttable/overview`
-- [ ] `darkroom/overview` @elstoc next
+- [x] `darkroom/overview`
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR)
 - [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
