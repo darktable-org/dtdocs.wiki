@@ -39,7 +39,7 @@ Sections to write/finish:
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
 - [ ] `tethering`
 - [ ] `map`
-- [ ] `slideshow`
+- [x] `slideshow`
 - [ ] `print`
 - [ ] `module-reference/processing-modules/basic-adjustments`
 - [ ] `module-reference/processing-modules/channel-mixer`
@@ -57,7 +57,7 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/rgb-levels` (pascal has already drafted for current manual)
 - [ ] `module-reference/processing-modules/spot-removal`
 - [ ] `module-reference/processing-modules/tone-curve`
-- [ ] `module-reference/processing-modules/tone-equalizer`
+- [x] `module-reference/processing-modules/tone-equalizer`
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
 - [ ] `module-reference/utility-modules/darkroom/module-order`
@@ -72,5 +72,5 @@ Sections to write/finish:
 - [ ] `scripting-with-lua`
 - [ ] `guides-and-tutorials`
 - [ ] `special-topics/darktable-chart`
-- [ ] `special-topics/program-invocation` rewrite (@johnny-bit)
+- [x] `special-topics/program-invocation` rewrite (@johnny-bit)
 - [ ] `special-topics/variables`
