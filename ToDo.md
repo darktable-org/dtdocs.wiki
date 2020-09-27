@@ -51,8 +51,6 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
 - [ ] `module-reference/utility-modules/darkroom/module-order`
-- [ ] `module-reference/utility-modules/map/find-location`
-- [ ] `module-reference/utility-modules/map/map-settings`
 - [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates)
 - [ ] `module-reference/utility-modules/shared/tagging` **WIP @matt-maguire**
 - [ ] `module-reference/utility-modules/tethering/camera-settings`
