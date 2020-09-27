@@ -41,7 +41,6 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/crop-and-rotate`
 - [ ] `module-reference/processing-modules/denoise-nl-means`
 - [ ] `module-reference/processing-modules/denoise-profiled`
-- [ ] `module-reference/processing-modules/filmic-rgb` v4 incl highlight reconstruction
 - [ ] `module-reference/processing-modules/liquify`
 - [ ] `module-reference/processing-modules/negadoctor`
 - [ ] `module-reference/processing-modules/perspective-correction`
