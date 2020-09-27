@@ -31,7 +31,6 @@ Sections to write/finish:
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR)
 - [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
-- [ ] `tethering` **@elstoc WIP**
 - [ ] `module-reference/processing-modules/basic-adjustments`
 - [ ] `module-reference/processing-modules/channel-mixer`
 - [ ] `module-reference/processing-modules/color-zones`
@@ -51,9 +50,6 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
 - [ ] `module-reference/utility-modules/darkroom/module-order`
 - [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates)
-- [ ] `module-reference/utility-modules/shared/tagging` **WIP @matt-maguire**
-- [ ] `module-reference/utility-modules/tethering/camera-settings` **@elstoc WIP**
-- [ ] `module-reference/utility-modules/tethering/live-view` **@elstoc WIP**
-- [ ] `module-reference/utility-modules/tethering/session` **@elstoc WIP**
+- [ ] `module-reference/utility-modules/shared/tagging` **@matt-maguire WIP**
 - [ ] `guides-and-tutorials`
 - [ ] `special-topics/darktable-chart`
