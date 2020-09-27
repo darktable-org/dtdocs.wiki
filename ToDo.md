@@ -59,6 +59,5 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/tethering/camera-settings`
 - [ ] `module-reference/utility-modules/tethering/live-view`
 - [ ] `module-reference/utility-modules/tethering/session`
-- [ ] `scripting-with-lua` **@elstoc working on this next**
 - [ ] `guides-and-tutorials`
 - [ ] `special-topics/darktable-chart`
