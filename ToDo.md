@@ -33,7 +33,6 @@ Sections to write/finish:
 - [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
 - [ ] `tethering`
-- [ ] `map`
 - [ ] `module-reference/processing-modules/basic-adjustments`
 - [ ] `module-reference/processing-modules/channel-mixer`
 - [ ] `module-reference/processing-modules/color-zones`
