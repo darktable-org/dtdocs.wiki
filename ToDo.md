@@ -21,7 +21,6 @@ At the end of this we'll need a few reviews:
 Sections from the current user manual that are missing
 
 - [ ] 2.1.4 Full Preview
-- [ ] 2.3.4 Timeline
 - [ ] 2.3.6 Lua Scripts Installer
 - [ ] Lua API manual is currently built separately - should that be out of scope here (for now)?
 
