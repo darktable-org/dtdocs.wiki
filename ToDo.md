@@ -52,4 +52,4 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates)
 - [ ] `module-reference/utility-modules/shared/tagging` **@matt-maguire WIP**
 - [ ] `guides-and-tutorials`
-- [ ] `special-topics/darktable-chart`
+- [ ] `special-topics/darktable-chart` **@elstoc WIP**
