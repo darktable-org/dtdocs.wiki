@@ -56,7 +56,7 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/map/find-location`
 - [ ] `module-reference/utility-modules/map/map-settings`
 - [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates)
-- [ ] `module-reference/utility-modules/shared/tagging`
+- [ ] `module-reference/utility-modules/shared/tagging` **WIP @matt-maguire**
 - [ ] `module-reference/utility-modules/tethering/camera-settings`
 - [ ] `module-reference/utility-modules/tethering/live-view`
 - [ ] `module-reference/utility-modules/tethering/session`
