@@ -27,7 +27,7 @@ Sections from the current user manual that are missing
 Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary)
-- [ ] `overview/basic-workflow`
+- [ ] `overview/workflow/export-metadata-upload`
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR)
 - [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
@@ -50,5 +50,4 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
 - [ ] `module-reference/utility-modules/darkroom/module-order`
 - [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates)
-- [ ] `module-reference/utility-modules/shared/tagging` **@matt-maguire WIP**
 - [ ] `guides-and-tutorials`
