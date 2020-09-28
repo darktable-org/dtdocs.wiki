@@ -29,7 +29,7 @@ Sections to write/finish:
 - [ ] Add images (only where absolutely necessary)
 - [ ] `overview/workflow/export-metadata-upload`
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR)
-- [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves
+- [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves **@elstoc WIP**
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
 - [ ] `module-reference/processing-modules/basic-adjustments`
 - [ ] `module-reference/processing-modules/channel-mixer`
