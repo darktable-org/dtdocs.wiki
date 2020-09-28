@@ -34,14 +34,13 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/channel-mixer`
 - [ ] `module-reference/processing-modules/color-zones`
 - [ ] `module-reference/processing-modules/contrast-equalizer`
-- [ ] `module-reference/processing-modules/crop-and-rotate`
 - [ ] `module-reference/processing-modules/denoise-nl-means`
 - [ ] `module-reference/processing-modules/denoise-profiled`
 - [ ] `module-reference/processing-modules/liquify`
 - [ ] `module-reference/processing-modules/negadoctor`
 - [ ] `module-reference/processing-modules/perspective-correction`
 - [ ] `module-reference/processing-modules/retouch`
-- [ ] `module-reference/processing-modules/rgb-levels` (pascal has already drafted for current manual)
+- [ ] `module-reference/processing-modules/rgb-levels` (**@elstoc WIP**)
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
 - [ ] `module-reference/utility-modules/darkroom/module-order`
