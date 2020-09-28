@@ -29,7 +29,6 @@ Sections to write/finish:
 - [ ] Add images (only where absolutely necessary)
 - [ ] `overview/workflow/export-metadata-upload`
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR)
-- [ ] `darkroom/interacting-with-modules/curves` An overview on interacting with tone curves **@elstoc WIP**
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
 - [ ] `module-reference/processing-modules/basic-adjustments`
 - [ ] `module-reference/processing-modules/channel-mixer`
@@ -42,9 +41,7 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/negadoctor`
 - [ ] `module-reference/processing-modules/perspective-correction`
 - [ ] `module-reference/processing-modules/retouch`
-- [ ] `module-reference/processing-modules/rgb-curve` **@elstoc WIP**
 - [ ] `module-reference/processing-modules/rgb-levels` (pascal has already drafted for current manual)
-- [ ] `module-reference/processing-modules/tone-curve` **@elstoc WIP**
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
 - [ ] `module-reference/utility-modules/darkroom/module-order`
