@@ -42,7 +42,7 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/negadoctor`
 - [ ] `module-reference/processing-modules/perspective-correction`
 - [ ] `module-reference/processing-modules/retouch`
-- [ ] `module-reference/processing-modules/rgb-curve` (pascal has already drafted for current manual)
+- [ ] `module-reference/processing-modules/rgb-curve` **@elstoc WIP**
 - [ ] `module-reference/processing-modules/rgb-levels` (pascal has already drafted for current manual)
 - [ ] `module-reference/processing-modules/tone-curve` **@elstoc WIP**
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
