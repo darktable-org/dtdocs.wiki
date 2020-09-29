@@ -33,7 +33,6 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/contrast-equalizer`
 - [ ] `module-reference/processing-modules/denoise-nl-means`
 - [ ] `module-reference/processing-modules/denoise-profiled`
-- [ ] `module-reference/processing-modules/liquify` **@elstoc WIP**
 - [ ] `module-reference/processing-modules/negadoctor`
 - [ ] `module-reference/processing-modules/perspective-correction`
 - [ ] `module-reference/processing-modules/retouch`
