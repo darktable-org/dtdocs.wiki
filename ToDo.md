@@ -30,8 +30,8 @@ Sections to write/finish:
 - [ ] `overview/workflow/export-metadata-upload` (**@matt-maguire WIP**)
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
-- [ ] `module-reference/processing-modules/basic-adjustments` (**@matt-maguire WIP**)
-- [ ] `module-reference/processing-modules/channel-mixer`
+- [ ] `module-reference/processing-modules/basic-adjustments`
+- [ ] `module-reference/processing-modules/channel-mixer` (**@matt-maguire WIP**)
 - [ ] `module-reference/processing-modules/color-zones`
 - [ ] `module-reference/processing-modules/contrast-equalizer`
 - [ ] `module-reference/processing-modules/denoise-nl-means`
