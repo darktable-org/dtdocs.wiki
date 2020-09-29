@@ -38,7 +38,7 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/perspective-correction`
 - [ ] `module-reference/processing-modules/retouch`
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
-- [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR)
+- [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
 - [ ] `module-reference/utility-modules/darkroom/module-order`
 - [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates)
 - [ ] `guides-and-tutorials`
