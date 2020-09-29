@@ -40,5 +40,5 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning`
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
 - [ ] `module-reference/utility-modules/darkroom/module-order`
-- [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates)
+- [ ] `module-reference/utility-modules/shared/histogram` (reflect recent usermanual updates) **@elstoc WIP**
 - [ ] `guides-and-tutorials`
