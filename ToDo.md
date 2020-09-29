@@ -27,7 +27,7 @@ Sections from the current user manual that are missing
 Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary)
-- [ ] `overview/workflow/export-metadata-upload`
+- [ ] `overview/workflow/export-metadata-upload` (**@matt-maguire WIP**)
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR)
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
 - [ ] `module-reference/processing-modules/basic-adjustments` (**@matt-maguire WIP**)
