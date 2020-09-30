@@ -28,7 +28,7 @@ Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary)
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
-- [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt
+- [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt **[@matt-maguire WIP]**
 - [ ] `module-reference/processing-modules/color-zones`
 - [ ] `module-reference/processing-modules/contrast-equalizer`
 - [ ] `module-reference/processing-modules/denoise-nl-means`
