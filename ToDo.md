@@ -13,6 +13,7 @@ A few non-content-related things:
 - [ ] Consistent fixed-width font (code blocks and inline code in the same font/color)
 - [ ] Slightly larger gap between paragraphs
 - [ ] Section numbering and reduced header font sizes
+- [ ] Make the side panel and content panel scroll independently (so that the side panel doesn't reset position when you click on a link). Even better would be for the side panel to always show the current content page and scroll to the new page if you click on a link. (I don't want much)
 
 # Content
 
