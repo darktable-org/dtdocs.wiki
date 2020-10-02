@@ -33,7 +33,7 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/))
 - [ ] `module-reference/processing-modules/perspective-correction`
 - [ ] `module-reference/processing-modules/retouch` (see the [darktable 2.6 blog post](https://www.darktable.org/2018/12/darktable-26/))
-- [ ] `module-reference/utility-modules/darkroom/clipping-warning` (some documentation in [#6253](https://github.com/darktable-org/darktable/pull/6253)
+- [ ] `module-reference/utility-modules/darkroom/clipping-warning` (some documentation in [#6253](https://github.com/darktable-org/darktable/pull/6253))
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
 - [ ] `module-reference/utility-modules/darkroom/module-order`
 - [ ] `guides-and-tutorials`
