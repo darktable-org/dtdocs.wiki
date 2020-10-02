@@ -31,7 +31,7 @@ Sections to write/finish:
 - [ ] `darkroom/interacting-with-modules/wavelets` Wavelet decomposition -- what it is and how it is used in dt **[@matt-maguire WIP]**
 - [ ] `module-reference/processing-modules/color-zones`
 - [ ] `module-reference/processing-modules/contrast-equalizer`
-- [ ] `module-reference/processing-modules/denoise-nl-means`
+- [ ] `module-reference/processing-modules/denoise-nl-means` (@matt-maguire: I think this is already done? Not sure we need to add anything more)
 - [ ] `module-reference/processing-modules/denoise-profiled` (needs new functionality to be documented and a general overhaul) **[@matt-maguire WIP]**
 - [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/))
 - [ ] `module-reference/processing-modules/perspective-correction`
