@@ -9,6 +9,9 @@ A few non-content-related things:
 - [ ] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
 - [ ] PDF / epub creation guide @paperdigits
 - [ ] Translation workflow - We'll use Weblate: https://weblate.pixls.us @paperdigits needs to figure out exactly how it works.
+
+# Style and Layout
+
 - [ ] Some options for displaying images (2, 3, 4 in a row; full width; half width; icon)
 - [ ] Consistent fixed-width font (code blocks and inline code in the same font/color)
 - [ ] Slightly larger gap between paragraphs
