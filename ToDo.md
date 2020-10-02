@@ -32,7 +32,7 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/color-zones`
 - [ ] `module-reference/processing-modules/contrast-equalizer`
 - [ ] `module-reference/processing-modules/denoise-nl-means`
-- [ ] `module-reference/processing-modules/denoise-profiled` (needs new functionality to be documented and a general overhaul) 
+- [ ] `module-reference/processing-modules/denoise-profiled` (needs new functionality to be documented and a general overhaul) **[@matt-maguire WIP]**
 - [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/))
 - [ ] `module-reference/processing-modules/perspective-correction`
 - [ ] `module-reference/processing-modules/retouch` (see the [darktable 2.6 blog post](https://www.darktable.org/2018/12/darktable-26/))
