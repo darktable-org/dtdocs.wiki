@@ -36,7 +36,7 @@ Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary)
 - [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
-- [ ] `module-reference/processing-modules/color-zones`
+- [ ] `module-reference/processing-modules/color-zones` **(@matt-maguire WIP)**
 - [ ] `module-reference/processing-modules/contrast-equalizer`
 - [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/))
 - [ ] `module-reference/processing-modules/perspective-correction`
