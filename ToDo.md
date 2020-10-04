@@ -47,5 +47,6 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning` (some documentation in [#6253](https://github.com/darktable-org/darktable/pull/6253)) **(@matt-maguire WIP)**
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
 - [ ] `module-reference/utility-modules/lighttable/lua-scripts-installer`
+- [ ] `lighttable/lighttable-modes/zoomable-lighttable` Needs more details about how it works
 - [ ] `module-reference/utility-modules/shared/focus-peaking`
 - [ ] `guides-and-tutorials`
