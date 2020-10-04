@@ -14,11 +14,11 @@ A few non-content-related things:
 # Style and Layout
 
 - [ ] Some options for displaying images (2, 3, 4 in a row; full width; half width; icon)
-- [ ] Consistent fixed-width font (code blocks and inline code in the same font/color)
-- [ ] Slightly larger gap between paragraphs
+- [x] Consistent fixed-width font (code blocks and inline code in the same font/color)
+- [x] Slightly larger gap between paragraphs
 - [ ] Section numbering and reduced header font sizes
 - [ ] Make the side panel and content panel scroll independently (so that the side panel doesn't reset position when you click on a link). Even better would be for the side panel to always show the current content page and scroll to the new page if you click on a link. (I don't want much)
-- [ ] Previous/Next buttons on website to navigate content
+- [x] Previous/Next buttons on website to navigate content
 - [ ] Definition Lists: Perhaps a bit more space between definitions and a smaller indent (on the pdf anyway). I've tried using them for keyboard shortcuts but it doesn't really look right with a single letter (for the shortcut) followed by that big an indent.
 
 # Content
