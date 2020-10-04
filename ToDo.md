@@ -38,14 +38,13 @@ Sections from the current user manual that are missing
 Sections to write/finish:
 
 - [ ] Add images (only where absolutely necessary)
-- [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
+- [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search ((OMG [#5683](https://github.com/darktable-org/darktable/pull/5683) is merged - guess we'd better start documenting it)
 - [ ] `module-reference/processing-modules/color-zones` **(@matt-maguire WIP)**
 - [ ] `module-reference/processing-modules/contrast-equalizer` **(@matt-maguire WIP)**
 - [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/))
-- [ ] `module-reference/processing-modules/perspective-correction` **(@matt-maguire WIP)**
 - [ ] `module-reference/processing-modules/retouch` (see the [darktable 2.6 blog post](https://www.darktable.org/2018/12/darktable-26/))
 - [ ] `module-reference/utility-modules/darkroom/clipping-warning` (some documentation in [#6253](https://github.com/darktable-org/darktable/pull/6253)) **(@matt-maguire WIP)**
-- [ ] `module-reference/utility-modules/darkroom/module-groups` (wait for AlicVB PR [#5683](https://github.com/darktable-org/darktable/pull/5683))
+- [ ] `module-reference/utility-modules/darkroom/module-groups` (OMG [#5683](https://github.com/darktable-org/darktable/pull/5683) is merged - guess we'd better start documenting it)
 - [ ] `module-reference/utility-modules/lighttable/lua-scripts-installer`
 - [ ] `lighttable/lighttable-modes/zoomable-lighttable` Needs more details about how it works
 - [ ] `module-reference/utility-modules/shared/focus-peaking`
