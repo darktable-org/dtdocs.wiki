@@ -48,4 +48,5 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/lighttable/lua-scripts-installer`
 - [ ] `lighttable/lighttable-modes/zoomable-lighttable` Needs more details about how it works - this section is virtually empty at the moment.
 - [ ] `module-reference/utility-modules/shared/focus-peaking`
+- [ ] `module-reference/utility-modules/darkroom/color-assessment`
 - [ ] `guides-and-tutorials`
