@@ -48,6 +48,6 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (OMG [#5683](https://github.com/darktable-org/darktable/pull/5683) is merged - guess we'd better start documenting it)
 - [ ] `module-reference/utility-modules/lighttable/lua-scripts-installer`
 - [ ] `lighttable/lighttable-modes/zoomable-lighttable` Needs more details about how it works - this section is virtually empty at the moment.
-- [ ] `module-reference/utility-modules/shared/focus-peaking` (some info in [#3716](https://github.com/darktable-org/darktable/pull/3726))
-- [ ] `module-reference/utility-modules/darkroom/color-assessment`
+- [ ] `module-reference/utility-modules/shared/focus-peaking` (some info in [#3716](https://github.com/darktable-org/darktable/pull/3716))
+- [ ] `module-reference/utility-modules/darkroom/color-assessment1
 - [ ] `guides-and-tutorials`
