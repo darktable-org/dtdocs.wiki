@@ -21,6 +21,7 @@ A few non-content-related things:
 - [ ] Make the side panel and content panel scroll independently (so that the side panel doesn't reset position when you click on a link). Even better would be for the side panel to always show the current content page and scroll to the new page if you click on a link. (I don't want much)
 - [x] Previous/Next buttons on website to navigate content
 - [ ] Definition Lists: Perhaps a bit more space between definitions and a smaller indent (on the pdf anyway). I've tried using them for keyboard shortcuts but it doesn't really look right with a single letter (for the shortcut) followed by that big an indent.
+- [ ] Where a module control has multiple options, each with a description, we need to agree the best way to present this, as there are a couple of ways it's being done at the moment, none of which are ideal. We should assume that the name of the control will be followed by one or more paragraphs of definition, followed by a paragraph for each of its options.
 
 # Content
 
