@@ -16,7 +16,7 @@ A few non-content-related things:
 - [ ] Some options for displaying images (2, 3, 4 in a row; full width; half width; icon)
 - [x] Consistent fixed-width font (code blocks and inline code in the same font/color)
 - [x] Slightly larger gap between paragraphs
-- [ ] Section numbering and 
+- [ ] Section numbering
 - [X] reduced header font sizes
 - [ ] Make the side panel and content panel scroll independently (so that the side panel doesn't reset position when you click on a link). Even better would be for the side panel to always show the current content page and scroll to the new page if you click on a link. (I don't want much)
 - [x] Previous/Next buttons on website to navigate content
