@@ -14,7 +14,7 @@ A few non-content-related things:
 # Style and Layout
 
 - [ ] Some options for displaying images (2, 3, 4 in a row; full width; half width; icon)
-- [x] Consistent fixed-width font (code blocks and inline code in the same font/color)
+- [ ] Make fixed-width font stand out a bit more. Currently it can be hard to distinguish between fixed-width and normal characters.
 - [x] Slightly larger gap between paragraphs
 - [ ] Section numbering
 - [X] reduced header font sizes
