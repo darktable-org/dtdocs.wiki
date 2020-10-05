@@ -46,7 +46,6 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/contrast-equalizer` **(@matt-maguire WIP)**
 - [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/))
 - [ ] `module-reference/processing-modules/retouch` (see the [darktable 2.6 blog post](https://www.darktable.org/2018/12/darktable-26/))
-- [ ] `module-reference/utility-modules/darkroom/clipping-warning` (some documentation in [#6253](https://github.com/darktable-org/darktable/pull/6253)) **(@matt-maguire WIP)**
 - [ ] `module-reference/utility-modules/darkroom/module-groups` (OMG [#5683](https://github.com/darktable-org/darktable/pull/5683) is merged - guess we'd better start documenting it)
 - [ ] `module-reference/utility-modules/lighttable/lua-scripts-installer`
 - [ ] `lighttable/lighttable-modes/zoomable-lighttable` Needs more details about how it works - this section is virtually empty at the moment.
