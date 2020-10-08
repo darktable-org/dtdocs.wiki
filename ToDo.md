@@ -51,5 +51,5 @@ Sections to write/finish:
 - [ ] `module-reference/utility-modules/lighttable/lua-scripts-installer`
 - [ ] `lighttable/lighttable-modes/zoomable-lighttable` Needs more details about how it works - this section is virtually empty at the moment. [@matt-maguire not sure there is a lot to be said for this feature -- if you have a lot of photos in your collection, you can zoom out with mouse wheel, drag the view around until you see what you are looking for in the thumbnails, then zoom back in. Doesn't seem too useful unless you have already cached the thumbnails, otherwise it takes a long time to draw them, at least for my 61MP camera. Maybe can mention something about the darktable-generate-cache cli tool?]
 - [ ] `module-reference/utility-modules/shared/focus-peaking` (some info in [#3716](https://github.com/darktable-org/darktable/pull/3716))
-- [ ] `module-reference/utility-modules/darkroom/color-assessment1
+- [ ] `module-reference/utility-modules/darkroom/color-assessment1` (some info in [#3736](https://github.com/darktable-org/darktable/pull/3736))
 - [ ] `guides-and-tutorials`
