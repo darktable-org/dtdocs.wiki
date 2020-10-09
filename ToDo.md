@@ -30,7 +30,7 @@ A few non-content-related things:
 
 At the end of this we'll need a few reviews:
 
-- [ ] Where are images required?
+- [ ] Are there any more sections that would be better explained with images?
 - [ ] Copy edit: is this still in English
 - [ ] Tech edit: does this still reflect how darktable works
 
