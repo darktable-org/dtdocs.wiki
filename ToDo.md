@@ -37,7 +37,6 @@ At the end of this we'll need a few reviews:
 Sections from the current user manual that are missing
 
 - [ ] 2.1.4 Full Preview
-- [ ] 2.3.6 Lua Scripts Installer
 - [ ] Lua API manual is currently built separately - should that be out of scope here (for now)?
 
 Sections to write/finish:
@@ -47,5 +46,4 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/))
 - [ ] `module-reference/processing-modules/retouch` (see the [darktable 2.6 blog post](https://www.darktable.org/2018/12/darktable-26/))
 - [ ] `module-reference/utility-modules/darkroom/module-groups` ([#5683](https://github.com/darktable-org/darktable/pull/5683) is merged))
-- [ ] `module-reference/utility-modules/lighttable/lua-scripts-installer`
 - [ ] `guides-and-tutorials`
