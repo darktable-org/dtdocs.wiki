@@ -41,7 +41,7 @@ Sections from the current user manual that are missing
 
 Sections to write/finish:
 
-- [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (OMG [#5683](https://github.com/darktable-org/darktable/pull/5683) is merged - guess we'd better start documenting it)
+- [ ] `darkroom/interacting-with-modules/search-and-group` Module groups and search (OMG [#5683](https://github.com/darktable-org/darktable/pull/5683) is merged - guess we'd better start documenting it) **(@matt-maguire WIP)**
 - [ ] `module-reference/processing-modules/contrast-equalizer` **(@matt-maguire WIP)**
 - [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/)) **(@matt-maguire WIP)**
 - [ ] `module-reference/processing-modules/retouch` (see the [darktable 2.6 blog post](https://www.darktable.org/2018/12/darktable-26/)) **(@matt-maguire WIP)**
