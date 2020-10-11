@@ -6,7 +6,7 @@ Newest items at the top
 
 - [ ] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
 - [ ] add monochrome to presets autoapply [6496](https://github.com/darktable-org/darktable/pull/6496) -- official manual updates here [6505](https://github.com/darktable-org/darktable/pull/6505)
-- [ ] iop layouts [5683](https://github.com/darktable-org/darktable/pull/5683)
+- [x] iop layouts [5683](https://github.com/darktable-org/darktable/pull/5683) Mostly done. Waiting for new presets PR to land.
 - [ ] option to hide built-in presets [6398](https://github.com/darktable-org/darktable/pull/6398)
 - [ ] monochrome images workflow [6447](https://github.com/darktable-org/darktable/pull/6447) -- official manual updates here [6501](https://github.com/darktable-org/darktable/pull/6501)
 - [ ] export module print size enhancements [6465](https://github.com/darktable-org/darktable/pull/6465)
@@ -18,7 +18,7 @@ Newest items at the top
 - [ ] database backups and corruption checks [6348](https://github.com/darktable-org/darktable/pull/6348)
 - [ ] resized notebook tabs [6375](https://github.com/darktable-org/darktable/pull/6375)
 - [ ] overhaul global color picker [6350](https://github.com/darktable-org/darktable/pull/6350) plus [6367](https://github.com/darktable-org/darktable/pull/6367) and [6368](https://github.com/darktable-org/darktable/pull/6368)
-- [ ] module name ellipsization [6334](https://github.com/darktable-org/darktable/pull/6334)
+- [x] module name ellipsization [6334](https://github.com/darktable-org/darktable/pull/6334) No impact on usermanual
 - [ ] usermanual: add rgb curve & levels. Update color zones & tone curve [6323](https://github.com/darktable-org/darktable/pull/6323)
 - [ ] dynamic header buttons [6224](https://github.com/darktable-org/darktable/pull/6224); usermanual changes in [6332](https://github.com/darktable-org/darktable/pull/6332)
 - [ ] usermanual: import from camera changes [6314](https://github.com/darktable-org/darktable/pull/6314)
@@ -55,4 +55,4 @@ Newest items at the top
 - [ ] wavelet retouch speedup [5205](https://github.com/darktable-org/darktable/pull/5205)
 - [ ] theme tweaks workflow improvement [5969](https://github.com/darktable-org/darktable/pull/5969)
 - [ ] focus peaking button [5798](https://github.com/darktable-org/darktable/pull/5798)
-- [ ] retouch gui rework [5497](https://github.com/darktable-org/darktable/pull/5497)
+- [x] retouch gui rework [5497](https://github.com/darktable-org/darktable/pull/5497) Just a screenshot. Already covered.
