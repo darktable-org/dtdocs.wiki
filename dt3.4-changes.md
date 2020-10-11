@@ -12,3 +12,6 @@
 - [ ] database backups and corruption checks (https://github.com/darktable-org/darktable/pull/6348)
 - [ ] resized notebook tabs (https://github.com/darktable-org/darktable/pull/6375)
 - [ ] overhaul global color picker (https://github.com/darktable-org/darktable/pull/6350) plus (https://github.com/darktable-org/darktable/pull/6367) and (https://github.com/darktable-org/darktable/pull/6368)
+- [ ] module name ellipsization (https://github.com/darktable-org/darktable/pull/6334)
+- [ ] usermanual: add rgb curve & levels. Update color zones & tone curve (https://github.com/darktable-org/darktable/pull/6323)
+- [ ] usermanual: dynamic header buttons (https://github.com/darktable-org/darktable/pull/6332)
