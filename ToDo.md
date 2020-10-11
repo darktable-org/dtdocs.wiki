@@ -42,4 +42,4 @@ Sections to write/finish:
 
 # Incorporate 3.4 Changes
 
-- [ ] Go through the darktable closed PR list (3.4 milestone) and list all new features and 'official' usermanual changes, to ensure that all are incorporated into the current dtdocs site. At the same time, can also update the list in the 3.4 release article (and perhaps reuse some of our own content in it).
+- [ ] Go through the darktable closed PR list (3.4 milestone) and list all new features and 'official' usermanual changes, to ensure that all are incorporated into the current dtdocs site. At the same time, can also update the list in the 3.4 release article (and perhaps reuse some of our own content in it). **@elstoc reluctantly volunteers for this**
