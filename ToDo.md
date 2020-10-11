@@ -44,3 +44,7 @@ Sections to write/finish:
 - [ ] `module-reference/processing-modules/contrast-equalizer` **(@matt-maguire WIP)**
 - [ ] `module-reference/utility-modules/darkroom/manage-module-layouts` **draft pushed - will need further edits once [#6489](https://github.com/darktable-org/darktable/pull/6489) is merged**
 - [ ] `guides-and-tutorials`
+
+# Incorporate 3.4 Changes
+
+- [ ] Go through the darktable commit log from 3.2.1 to 3.4 and list all new features and 'official' usermanual changes, to ensure that all are incorporated into the current version. At the same time, can also update the list in the 3.4 release article (and perhaps reuse some of our own content in it).
