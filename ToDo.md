@@ -42,6 +42,5 @@ Sections from the current user manual that are missing
 Sections to write/finish:
 
 - [ ] `module-reference/processing-modules/contrast-equalizer` **(@matt-maguire WIP)**
-- [ ] `module-reference/processing-modules/negadoctor` (see the [darktable 3.2 blog post](https://www.darktable.org/2020/08/darktable-3-2/)) **(@matt-maguire WIP)**
-- [ ] `module-reference/utility-modules/darkroom/module-groups` **draft pushed - will need further edits once [#6489](https://github.com/darktable-org/darktable/pull/6489) is merged**
+- [ ] `module-reference/utility-modules/darkroom/manage-module-layouts` **draft pushed - will need further edits once [#6489](https://github.com/darktable-org/darktable/pull/6489) is merged**
 - [ ] `guides-and-tutorials`
