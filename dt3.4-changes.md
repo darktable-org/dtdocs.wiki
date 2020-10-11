@@ -26,3 +26,4 @@
 - [ ] overexposure warning (https://github.com/darktable-org/darktable/pull/6253)
 - [ ] filmic: improved graph views (https://github.com/darktable-org/darktable/pull/5996)
 - [ ] collect: combobox grouping (https://github.com/darktable-org/darktable/pull/6215)
+- [ ] usermanual: preferences rework (https://github.com/darktable-org/darktable/pull/6146)
