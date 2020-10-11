@@ -49,7 +49,7 @@ Newest items at the top
 - [ ] preferences: restart required toast [6036](https://github.com/darktable-org/darktable/pull/6036) [5957](https://github.com/darktable-org/darktable/pull/5957)
 - [ ] histogram in tethering mode [5714](https://github.com/darktable-org/darktable/pull/5714)
 - [ ] similar interfaces for basecurve/tonecurve [6043](https://github.com/darktable-org/darktable/pull/6043)
-- [ ] preferences: separate delete/discard options [6016](https://github.com/darktable-org/darktable/pull/6016)
+- [x] preferences: separate delete/discard options [6016](https://github.com/darktable-org/darktable/pull/6016)
 - [x] bilateral filter speedup [5998](https://github.com/darktable-org/darktable/pull/5998)
 - [x] wavelet denoise speedup [5204](https://github.com/darktable-org/darktable/pull/5204)
 - [x] wavelet retouch speedup [5205](https://github.com/darktable-org/darktable/pull/5205)
