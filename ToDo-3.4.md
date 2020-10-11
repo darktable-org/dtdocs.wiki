@@ -50,9 +50,9 @@ Newest items at the top
 - [ ] histogram in tethering mode [5714](https://github.com/darktable-org/darktable/pull/5714)
 - [ ] similar interfaces for basecurve/tonecurve [6043](https://github.com/darktable-org/darktable/pull/6043)
 - [ ] preferences: separate delete/discard options [6016](https://github.com/darktable-org/darktable/pull/6016)
-- [d] bilateral filter speedup [5998](https://github.com/darktable-org/darktable/pull/5998)
-- [d] wavelet denoise speedup [5204](https://github.com/darktable-org/darktable/pull/5204)
-- [d] wavelet retouch speedup [5205](https://github.com/darktable-org/darktable/pull/5205)
+- [x] bilateral filter speedup [5998](https://github.com/darktable-org/darktable/pull/5998)
+- [x] wavelet denoise speedup [5204](https://github.com/darktable-org/darktable/pull/5204)
+- [x] wavelet retouch speedup [5205](https://github.com/darktable-org/darktable/pull/5205)
 - [x] theme tweaks workflow improvement [5969](https://github.com/darktable-org/darktable/pull/5969)
 - [x] focus peaking button [5798](https://github.com/darktable-org/darktable/pull/5798)
 - [x] retouch gui rework [5497](https://github.com/darktable-org/darktable/pull/5497) Just a screenshot. Already covered.
