@@ -39,7 +39,7 @@ Newest items at the top
 - [ ] presets: rework [6093](https://github.com/darktable-org/darktable/pull/6093)
 - [x] whitebalance: ui rework [4360](https://github.com/darktable-org/darktable/pull/4360)
 - [x] nlmeans: speedup [5974](https://github.com/darktable-org/darktable/pull/5974)
-- [ ] workflow prefs: no restart [6097](https://github.com/darktable-org/darktable/pull/6097)
+- [x] workflow prefs: no restart [6097](https://github.com/darktable-org/darktable/pull/6097)
 - [ ] pixelpipe cache for faster UI [5576](https://github.com/darktable-org/darktable/pull/5576)
 - [x] contrast equalizer speedup [5213](https://github.com/darktable-org/darktable/pull/5213)
 - [ ] darktable-cli new features [6054](https://github.com/darktable-org/darktable/pull/6054)
