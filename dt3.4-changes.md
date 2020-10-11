@@ -1,3 +1,9 @@
+This list reflects PRs with the 3.4 milestone that have been merged up to 6pm BST on 11 October. I've just included things that look like new features or usermanual changes. Tick each one to confirm that the change is incorporated into dtdocs.
+
+At some point we'll reuse this list for the dt3.4 blog post
+
+Newest items at the top
+
 - [ ] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
 - [ ] add monochrome to presets autoapply [6496](https://github.com/darktable-org/darktable/pull/6496) -- official manual updates here [6505](https://github.com/darktable-org/darktable/pull/6505)
 - [ ] iop layouts [5683](https://github.com/darktable-org/darktable/pull/5683)
