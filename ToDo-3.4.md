@@ -8,7 +8,7 @@ Newest items at the top
 - [ ] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
 - [ ] add monochrome to presets autoapply [6496](https://github.com/darktable-org/darktable/pull/6496) -- official manual updates here [6505](https://github.com/darktable-org/darktable/pull/6505)
 - [x] iop layouts [5683](https://github.com/darktable-org/darktable/pull/5683) Mostly done. Waiting for new presets PR to land.
-- [ ] option to hide built-in presets [6398](https://github.com/darktable-org/darktable/pull/6398)
+- [x] option to hide built-in presets [6398](https://github.com/darktable-org/darktable/pull/6398)
 - [ ] monochrome images workflow [6447](https://github.com/darktable-org/darktable/pull/6447) -- official manual updates here [6501](https://github.com/darktable-org/darktable/pull/6501)
 - [x] export module print size enhancements [6465](https://github.com/darktable-org/darktable/pull/6465)
 - [x] retouch wavelet scale speedup [5522](https://github.com/darktable-org/darktable/pull/5522)
