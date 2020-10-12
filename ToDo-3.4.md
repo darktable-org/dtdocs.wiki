@@ -44,7 +44,7 @@ Newest items at the top
 - [x] pixelpipe cache for faster UI [5576](https://github.com/darktable-org/darktable/pull/5576)
 - [x] contrast equalizer speedup [5213](https://github.com/darktable-org/darktable/pull/5213)
 - [x] darktable-cli new features [6054](https://github.com/darktable-org/darktable/pull/6054)
-- [ ] usermanual: more updates [6055](https://github.com/darktable-org/darktable/pull/6055)
+- [x] usermanual: more updates [6055](https://github.com/darktable-org/darktable/pull/6055)
 - [x] usermanual: keyboard shortcuts [6050](https://github.com/darktable-org/darktable/pull/6050)
 - [x] usermanual: screen layout [6052](https://github.com/darktable-org/darktable/pull/6052)
 - [x] truncate history stack [6042](https://github.com/darktable-org/darktable/pull/6042) and docs [6048](https://github.com/darktable-org/darktable/pull/6048)
