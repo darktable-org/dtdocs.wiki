@@ -45,7 +45,7 @@ Newest items at the top
 - [x] darktable-cli new features [6054](https://github.com/darktable-org/darktable/pull/6054)
 - [ ] usermanual: more updates [6055](https://github.com/darktable-org/darktable/pull/6055)
 - [x] usermanual: keyboard shortcuts [6050](https://github.com/darktable-org/darktable/pull/6050)
-- [ ] usermanual: screen layout [6052](https://github.com/darktable-org/darktable/pull/6052)
+- [x] usermanual: screen layout [6052](https://github.com/darktable-org/darktable/pull/6052)
 - [x] truncate history stack [6042](https://github.com/darktable-org/darktable/pull/6042) and docs [6048](https://github.com/darktable-org/darktable/pull/6048)
 - [x] preferences: restart required toast [6036](https://github.com/darktable-org/darktable/pull/6036) [5957](https://github.com/darktable-org/darktable/pull/5957)
 - [x] histogram in tethering mode [5714](https://github.com/darktable-org/darktable/pull/5714)
