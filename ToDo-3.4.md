@@ -29,7 +29,7 @@ Newest items at the top
 - [ ] usermanual: tons of changes [6290](https://github.com/darktable-org/darktable/pull/6290)
 - [ ] usermanual: some more changes [6297](https://github.com/darktable-org/darktable/pull/6297)
 - [x] channelmixer: preserve highlights [4687](https://github.com/darktable-org/darktable/pull/4687)
-- [ ] usermanual: crop and rotate [6233](https://github.com/darktable-org/darktable/pull/6233)
+- [x] usermanual: crop and rotate [6233](https://github.com/darktable-org/darktable/pull/6233)
 - [x] overexposure warning [6253](https://github.com/darktable-org/darktable/pull/6253)
 - [x] filmic: improved graph views [5996](https://github.com/darktable-org/darktable/pull/5996)
 - [ ] collect: combobox grouping [6215](https://github.com/darktable-org/darktable/pull/6215)
