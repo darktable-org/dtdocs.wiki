@@ -16,7 +16,7 @@ Newest items at the top
 - [x] preferences - highlight non-default values [6429](https://github.com/darktable-org/darktable/pull/6429)
 - [x] performance - don't run IOPs that don't contribute to mask display [5516](https://github.com/darktable-org/darktable/pull/5516)
 - [x] preferences - rename "show search and module text entry" [6414](https://github.com/darktable-org/darktable/pull/6414)
-- [ ] database backups and corruption checks [6348](https://github.com/darktable-org/darktable/pull/6348)
+- [x] database backups and corruption checks [6348](https://github.com/darktable-org/darktable/pull/6348)
 - [x] resized notebook tabs [6375](https://github.com/darktable-org/darktable/pull/6375)
 - [ ] overhaul global color picker [6350](https://github.com/darktable-org/darktable/pull/6350) plus [6367](https://github.com/darktable-org/darktable/pull/6367) and [6368](https://github.com/darktable-org/darktable/pull/6368)
 - [x] module name ellipsization [6334](https://github.com/darktable-org/darktable/pull/6334) No impact on usermanual
