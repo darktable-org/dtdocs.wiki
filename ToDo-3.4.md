@@ -32,7 +32,7 @@ Newest items at the top
 - [x] usermanual: crop and rotate [6233](https://github.com/darktable-org/darktable/pull/6233)
 - [x] overexposure warning [6253](https://github.com/darktable-org/darktable/pull/6253)
 - [x] filmic: improved graph views [5996](https://github.com/darktable-org/darktable/pull/5996)
-- [ ] collect: combobox grouping [6215](https://github.com/darktable-org/darktable/pull/6215)
+- [x] collect: combobox grouping [6215](https://github.com/darktable-org/darktable/pull/6215)
 - [ ] usermanual: preferences rework [6146](https://github.com/darktable-org/darktable/pull/6146)
 - [ ] signal debugging [5433](https://github.com/darktable-org/darktable/pull/5433)
 - [x] usermanual: exposure bias [6149](https://github.com/darktable-org/darktable/pull/6149)
