@@ -36,7 +36,7 @@ Sections from the current user manual that are missing
 
 Sections to write/finish:
 
-- [ ] `module-reference/utility-modules/darkroom/manage-module-layouts` **draft pushed - will need further edits once [#6489](https://github.com/darktable-org/darktable/pull/6489) is merged**
+- [ ] `module-reference/utility-modules/darkroom/manage-module-layouts` **[#6489](https://github.com/darktable-org/darktable/pull/6489) is merged - need to update screenshot/preset descriptions**
 - [ ] `guides-and-tutorials`
 
 # Incorporate 3.4 Changes
