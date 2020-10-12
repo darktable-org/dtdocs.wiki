@@ -37,7 +37,7 @@ Newest items at the top
 - [ ] usermanual: preferences rework [6146](https://github.com/darktable-org/darktable/pull/6146)
 - [x] signal debugging [5433](https://github.com/darktable-org/darktable/pull/5433)
 - [x] usermanual: exposure bias [6149](https://github.com/darktable-org/darktable/pull/6149)
-- [ ] presets: rework [6093](https://github.com/darktable-org/darktable/pull/6093)
+- [x] presets: rework [6093](https://github.com/darktable-org/darktable/pull/6093)
 - [x] whitebalance: ui rework [4360](https://github.com/darktable-org/darktable/pull/4360)
 - [x] nlmeans: speedup [5974](https://github.com/darktable-org/darktable/pull/5974)
 - [x] workflow prefs: no restart [6097](https://github.com/darktable-org/darktable/pull/6097)
