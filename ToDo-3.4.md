@@ -4,7 +4,7 @@ At some point we'll reuse this list for the dt3.4 blog post
 
 Newest items at the top
 
-- [ ] usermanual: color management [6499](https://github.com/darktable-org/darktable/pull/6499)
+- [x] usermanual: color management [6499](https://github.com/darktable-org/darktable/pull/6499)
 - [ ] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
 - [ ] add monochrome to presets autoapply [6496](https://github.com/darktable-org/darktable/pull/6496) -- official manual updates here [6505](https://github.com/darktable-org/darktable/pull/6505)
 - [x] iop layouts [5683](https://github.com/darktable-org/darktable/pull/5683) Mostly done. Waiting for new presets PR to land.
