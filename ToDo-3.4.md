@@ -23,7 +23,7 @@ Newest items at the top
 - [x] module name ellipsization [6334](https://github.com/darktable-org/darktable/pull/6334) No impact on usermanual
 - [x] usermanual: add rgb curve & levels. Update color zones & tone curve [6323](https://github.com/darktable-org/darktable/pull/6323)
 - [x] dynamic header buttons [6224](https://github.com/darktable-org/darktable/pull/6224); usermanual changes in [6332](https://github.com/darktable-org/darktable/pull/6332)
-- [ ] usermanual: import from camera changes [6314](https://github.com/darktable-org/darktable/pull/6314)
+- [x] usermanual: import from camera changes [6314](https://github.com/darktable-org/darktable/pull/6314)
 - [x] inline iop renaming [6021](https://github.com/darktable-org/darktable/pull/6021)
 - [x] introspection to show changes in history stack [5770](https://github.com/darktable-org/darktable/pull/5770); usermanual changes in [6105](https://github.com/darktable-org/darktable/pull/6105)
 - [x] usermanual: colorpicker layout changes [6350](https://github.com/darktable-org/darktable/pull/6350)
