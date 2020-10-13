@@ -12,10 +12,10 @@ A few non-content-related things:
 
 # Style and Layout
 
-- [ ] Some options for displaying images (2, 3, 4 in a row; full width; half width; icon)
+- [X] Some options for displaying images (2, 3, 4 in a row; full width; half width; icon)
 - [ ] Make fixed-width font stand out a bit more. Currently it can be hard to distinguish between fixed-width and normal characters.
-- [ ] Section numbering
-- [ ] Make the side panel and content panel scroll independently (so that the side panel doesn't reset position when you click on a link). Even better would be for the side panel to always show the current content page and scroll to the new page if you click on a link. (I don't want much)
+- [ ] Section numbering (@paperdigits notes: Things are numbered in the PDF, but I don't see this adding value to the HTML.)
+- [X] Make the side panel and content panel scroll independently (so that the side panel doesn't reset position when you click on a link). Even better would be for the side panel to always show the current content page and scroll to the new page if you click on a link. (I don't want much)
 - [ ] Where a module control has multiple options, each with a description, we need to agree the best way to present this, as there are a couple of ways it's being done at the moment, none of which are ideal. We should assume that the name of the control will be followed by one or more paragraphs of definition, followed by a paragraph for each of its options.
 - [ ] Agree a consistent way to show keyboard and mouse shortcuts both inline and as a block. I would suggest that keyboard keys should be fixed-width but mouse actions (click, right-click, scroll) should not. This might take a bit of work to make consistent.
 - [ ] Previous/Next buttons don't work at the start/end of a directory of files is reached
