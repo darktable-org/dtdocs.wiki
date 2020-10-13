@@ -19,7 +19,7 @@ Newest items at the top
 - [x] preferences - rename "show search and module text entry" [6414](https://github.com/darktable-org/darktable/pull/6414)
 - [x] database backups and corruption checks [6348](https://github.com/darktable-org/darktable/pull/6348)
 - [x] resized notebook tabs [6375](https://github.com/darktable-org/darktable/pull/6375)
-- [ ] overhaul global color picker [6350](https://github.com/darktable-org/darktable/pull/6350) plus [6367](https://github.com/darktable-org/darktable/pull/6367) and [6368](https://github.com/darktable-org/darktable/pull/6368)
+- [x] overhaul global color picker [6350](https://github.com/darktable-org/darktable/pull/6350) plus [6367](https://github.com/darktable-org/darktable/pull/6367) and [6368](https://github.com/darktable-org/darktable/pull/6368)
 - [x] module name ellipsization [6334](https://github.com/darktable-org/darktable/pull/6334) No impact on usermanual
 - [x] usermanual: add rgb curve & levels. Update color zones & tone curve [6323](https://github.com/darktable-org/darktable/pull/6323)
 - [x] dynamic header buttons [6224](https://github.com/darktable-org/darktable/pull/6224); usermanual changes in [6332](https://github.com/darktable-org/darktable/pull/6332)
