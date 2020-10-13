@@ -27,7 +27,7 @@ Newest items at the top
 - [x] inline iop renaming [6021](https://github.com/darktable-org/darktable/pull/6021)
 - [x] introspection to show changes in history stack [5770](https://github.com/darktable-org/darktable/pull/5770); usermanual changes in [6105](https://github.com/darktable-org/darktable/pull/6105)
 - [ ] usermanual: colorpicker layout changes [6105](https://github.com/darktable-org/darktable/pull/6105)
-- [ ] usermanual: tons of changes [6290](https://github.com/darktable-org/darktable/pull/6290)
+- [x] usermanual: tons of changes [6290](https://github.com/darktable-org/darktable/pull/6290)
 - [x] usermanual: some more changes [6297](https://github.com/darktable-org/darktable/pull/6297)
 - [x] channelmixer: preserve highlights [4687](https://github.com/darktable-org/darktable/pull/4687)
 - [x] usermanual: crop and rotate [6233](https://github.com/darktable-org/darktable/pull/6233)
