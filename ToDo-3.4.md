@@ -13,7 +13,7 @@ Newest items at the top
 - [x] monochrome images workflow [6447](https://github.com/darktable-org/darktable/pull/6447) -- official manual updates here [6501](https://github.com/darktable-org/darktable/pull/6501)
 - [x] export module print size enhancements [6465](https://github.com/darktable-org/darktable/pull/6465)
 - [x] retouch wavelet scale speedup [5522](https://github.com/darktable-org/darktable/pull/5522)
-- [ ] libs height adjustment [6408](https://github.com/darktable-org/darktable/pull/6408) and [6389](https://github.com/darktable-org/darktable/pull/6389)
+- [x] libs height adjustment [6408](https://github.com/darktable-org/darktable/pull/6408) and [6389](https://github.com/darktable-org/darktable/pull/6389)
 - [x] preferences - highlight non-default values [6429](https://github.com/darktable-org/darktable/pull/6429)
 - [x] performance - don't run IOPs that don't contribute to mask display [5516](https://github.com/darktable-org/darktable/pull/5516)
 - [x] preferences - rename "show search and module text entry" [6414](https://github.com/darktable-org/darktable/pull/6414)
