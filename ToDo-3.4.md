@@ -4,7 +4,7 @@ At some point we'll reuse this list for the dt3.4 blog post
 
 Newest items at the top
 
-- [ ] fix popover padding [6521](https://github.com/darktable-org/darktable/pull/6521) - Might get an improved screenshot for `module-reference/utility-modules/darkroom/clipping`
+- [x] fix popover padding [6521](https://github.com/darktable-org/darktable/pull/6521) - improved screenshot for `module-reference/utility-modules/darkroom/clipping`
 - [ ] module group presets [6489](https://github.com/darktable-org/darktable/pull/6489)
 - [x] usermanual: color management [6499](https://github.com/darktable-org/darktable/pull/6499)
 - [x] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
