@@ -32,7 +32,6 @@ At the end of this we'll need a few reviews:
 
 Sections from the current user manual that are missing
 
-- [ ] 2.1.4 Full Preview
 - [ ] Lua API manual is currently built separately - should that be out of scope here (for now)?
 
 Sections to write/finish:
