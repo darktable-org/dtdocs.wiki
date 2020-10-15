@@ -19,7 +19,7 @@ A few non-content-related things:
 - [ ] Where a module control has multiple options, each with a description, we need to agree the best way to present this, as there are a couple of ways it's being done at the moment, none of which are ideal. We should assume that the name of the control will be followed by one or more paragraphs of definition, followed by a paragraph for each of its options.
 - [ ] Agree a consistent way to show keyboard and mouse shortcuts both inline and as a block. I would suggest that keyboard keys should be fixed-width but mouse actions (click, right-click, scroll) should not. This might take a bit of work to make consistent.
 - [ ] Previous/Next buttons don't work at the start/end of a directory of files is reached
-- [ ] Breadcrumbs at the top of page would be nice too
+- [X] Breadcrumbs at the top of page would be nice too
 - [X] How about a mid-grey background?! Would make the grey-on-black icons easier to see
 
 # Content
