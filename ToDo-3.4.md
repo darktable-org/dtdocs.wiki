@@ -4,6 +4,7 @@ At some point we'll reuse this list for the dt3.4 blog post
 
 Newest items at the top
 
+- [x] color contrast control names [6525](https://github.com/darktable-org/darktable/pull/6525)
 - [ ] more monochrome workflow [6516](https://github.com/darktable-org/darktable/pull/6516)
 - [ ] safe history copy [6520](https://github.com/darktable-org/darktable/pull/6520)
 - [x] fix popover padding [6521](https://github.com/darktable-org/darktable/pull/6521) - improved screenshot for `module-reference/utility-modules/darkroom/clipping`
