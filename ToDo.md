@@ -6,7 +6,7 @@ Please indicate that you want to take ownership of something before working on i
 
 A few non-content-related things:
 
-- [ ] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
+- [x] Finish writing the manifesto/announcement email (https://hackmd.io/kYPaRFX6QFa6_18oN_lQTg)
 - [ ] ePub creation (@paperdigits)
 - [ ] Translation workflow - We'll use Weblate: https://weblate.pixls.us @paperdigits needs to figure out exactly how it works.
 
