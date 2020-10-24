@@ -4,6 +4,7 @@ At some point we'll reuse this list for the dt3.4 blog post
 
 Newest items at the top
 
+- [ ] export scaling [6079](https://github.com/darktable-org/darktable/pull/6079)
 - [x] color contrast control names [6525](https://github.com/darktable-org/darktable/pull/6525)
 - [x] more monochrome workflow [6516](https://github.com/darktable-org/darktable/pull/6516)
 - [x] safe history copy [6520](https://github.com/darktable-org/darktable/pull/6520)
