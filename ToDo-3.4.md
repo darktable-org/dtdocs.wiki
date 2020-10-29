@@ -1,6 +1,6 @@
 This list reflects PRs with the 3.4 milestone that have been merged up to 9pm BST on 11 October. I've just included things that look like new features or usermanual changes. Tick each one to confirm that the change is incorporated into dtdocs, or if no change is required.
 
-Struck through items have been included in the WIP 3.4 blog post (https://hackmd.io/SEnOPyOeQ5i8xwXoPhYxYw)
+Struck through items have been included (or are not required) in the WIP 3.4 blog post (https://hackmd.io/SEnOPyOeQ5i8xwXoPhYxYw)
 
 Newest items at the top
 
@@ -14,7 +14,7 @@ Newest items at the top
 - [x] safe history copy [6520](https://github.com/darktable-org/darktable/pull/6520)
 - [x] fix popover padding [6521](https://github.com/darktable-org/darktable/pull/6521) - improved screenshot for `module-reference/utility-modules/darkroom/clipping`
 - [ ] module group presets [6489](https://github.com/darktable-org/darktable/pull/6489)
-- [x] usermanual: color management [6499](https://github.com/darktable-org/darktable/pull/6499)
+- [x] ~~usermanual: color management~~ [6499](https://github.com/darktable-org/darktable/pull/6499)
 - [x] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
 - [x] add monochrome to presets autoapply [6496](https://github.com/darktable-org/darktable/pull/6496) -- official manual updates here [6505](https://github.com/darktable-org/darktable/pull/6505)
 - [x] iop layouts [5683](https://github.com/darktable-org/darktable/pull/5683) Mostly done. Waiting for new presets PR to land.
@@ -30,22 +30,22 @@ Newest items at the top
 - [x] resized notebook tabs [6375](https://github.com/darktable-org/darktable/pull/6375)
 - [x] overhaul global color picker [6350](https://github.com/darktable-org/darktable/pull/6350) plus [6367](https://github.com/darktable-org/darktable/pull/6367) and [6368](https://github.com/darktable-org/darktable/pull/6368)
 - [x] module name ellipsization [6334](https://github.com/darktable-org/darktable/pull/6334) No impact on usermanual
-- [x] usermanual: add rgb curve & levels. Update color zones & tone curve [6323](https://github.com/darktable-org/darktable/pull/6323)
+- [x] ~~usermanual: add rgb curve & levels. Update color zones & tone curve~~ [6323](https://github.com/darktable-org/darktable/pull/6323)
 - [x] dynamic header buttons [6224](https://github.com/darktable-org/darktable/pull/6224); usermanual changes in [6332](https://github.com/darktable-org/darktable/pull/6332)
-- [x] usermanual: import from camera changes [6314](https://github.com/darktable-org/darktable/pull/6314)
+- [x] ~~usermanual: import from camera changes~~ [6314](https://github.com/darktable-org/darktable/pull/6314)
 - [x] inline iop renaming [6021](https://github.com/darktable-org/darktable/pull/6021)
 - [x] introspection to show changes in history stack [5770](https://github.com/darktable-org/darktable/pull/5770); usermanual changes in [6105](https://github.com/darktable-org/darktable/pull/6105)
-- [x] usermanual: colorpicker layout changes [6350](https://github.com/darktable-org/darktable/pull/6350)
-- [x] usermanual: tons of changes [6290](https://github.com/darktable-org/darktable/pull/6290)
-- [x] usermanual: some more changes [6297](https://github.com/darktable-org/darktable/pull/6297)
+- [x] ~~usermanual: colorpicker layout changes~~ [6350](https://github.com/darktable-org/darktable/pull/6350)
+- [x] ~~usermanual: tons of changes~~ [6290](https://github.com/darktable-org/darktable/pull/6290)
+- [x] ~~usermanual: some more changes~~ [6297](https://github.com/darktable-org/darktable/pull/6297)
 - [x] channelmixer: preserve highlights [4687](https://github.com/darktable-org/darktable/pull/4687)
-- [x] usermanual: crop and rotate [6233](https://github.com/darktable-org/darktable/pull/6233)
+- [x] ~~usermanual: crop and rotate~~ [6233](https://github.com/darktable-org/darktable/pull/6233)
 - [x] overexposure warning [6253](https://github.com/darktable-org/darktable/pull/6253)
 - [x] filmic: improved graph views [5996](https://github.com/darktable-org/darktable/pull/5996)
 - [x] collect: combobox grouping [6215](https://github.com/darktable-org/darktable/pull/6215)
-- [x] usermanual: preferences rework [6146](https://github.com/darktable-org/darktable/pull/6146)
+- [x] ~~usermanual: preferences rework~~ [6146](https://github.com/darktable-org/darktable/pull/6146)
 - [x] signal debugging [5433](https://github.com/darktable-org/darktable/pull/5433)
-- [x] usermanual: exposure bias [6149](https://github.com/darktable-org/darktable/pull/6149)
+- [x] ~~usermanual: exposure bias~~ [6149](https://github.com/darktable-org/darktable/pull/6149)
 - [x] presets: rework [6093](https://github.com/darktable-org/darktable/pull/6093)
 - [x] whitebalance: ui rework [4360](https://github.com/darktable-org/darktable/pull/4360)
 - [x] ~~nlmeans: speedup~~ [5974](https://github.com/darktable-org/darktable/pull/5974)
@@ -53,9 +53,9 @@ Newest items at the top
 - [x] ~~pixelpipe cache for faster UI~~ [5576](https://github.com/darktable-org/darktable/pull/5576)
 - [x] ~~contrast equalizer speedup~~ [5213](https://github.com/darktable-org/darktable/pull/5213)
 - [x] darktable-cli new features [6054](https://github.com/darktable-org/darktable/pull/6054)
-- [x] usermanual: more updates [6055](https://github.com/darktable-org/darktable/pull/6055)
-- [x] usermanual: keyboard shortcuts [6050](https://github.com/darktable-org/darktable/pull/6050)
-- [x] usermanual: screen layout [6052](https://github.com/darktable-org/darktable/pull/6052)
+- [x] ~~usermanual: more updates~~ [6055](https://github.com/darktable-org/darktable/pull/6055)
+- [x] ~~usermanual: keyboard shortcuts~~ [6050](https://github.com/darktable-org/darktable/pull/6050)
+- [x] ~~usermanual: screen layout~~ [6052](https://github.com/darktable-org/darktable/pull/6052)
 - [x] truncate history stack [6042](https://github.com/darktable-org/darktable/pull/6042) and docs [6048](https://github.com/darktable-org/darktable/pull/6048)
 - [x] preferences: restart required toast [6036](https://github.com/darktable-org/darktable/pull/6036) [5957](https://github.com/darktable-org/darktable/pull/5957)
 - [x] histogram in tethering mode [5714](https://github.com/darktable-org/darktable/pull/5714)
