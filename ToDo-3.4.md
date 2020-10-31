@@ -1,4 +1,4 @@
-This list reflects PRs with the 3.4 milestone that have been merged up to 9pm BST on 11 October. I've just included things that look like new features or usermanual changes. Tick each one to confirm that the change is incorporated into dtdocs, or if no change is required.
+This list reflects PRs with the 3.4 milestone that have been merged up to 31 October. I've just included things that look like new features or usermanual changes. Tick each one to confirm that the change is incorporated into dtdocs, or if no change is required.
 
 Struck through items have been included (or are not required) in the WIP 3.4 blog post (https://hackmd.io/SEnOPyOeQ5i8xwXoPhYxYw)
 
