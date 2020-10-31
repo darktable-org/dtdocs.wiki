@@ -4,6 +4,7 @@ Struck through items have been included (or are not required) in the WIP 3.4 blo
 
 Newest items at the top
 
+- [x] expand single module - collapse across groups [5155](https://github.com/darktable-org/darktable/pull/5155)
 - [x] export scaling [6079](https://github.com/darktable-org/darktable/pull/6079)
 - [ ] mark changed prefs [6615](https://github.com/darktable-org/darktable/pull/6615)
 - [ ] presets fix [6592](https://github.com/darktable-org/darktable/pull/6592)
