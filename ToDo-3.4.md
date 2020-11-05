@@ -9,7 +9,7 @@ Newest items at the top
 - [ ] mark changed prefs [6615](https://github.com/darktable-org/darktable/pull/6615)
 - [ ] presets fix [6592](https://github.com/darktable-org/darktable/pull/6592)
 - [x] ~~tone eq EIGF~~ [6444](https://github.com/darktable-org/darktable/pull/6444)
-- [ ] safe copy further changes [6587](https://github.com/darktable-org/darktable/pull/6587)
+- [x] safe copy further changes [6587](https://github.com/darktable-org/darktable/pull/6587)
 - [x] color contrast control names [6525](https://github.com/darktable-org/darktable/pull/6525)
 - [x] more monochrome workflow [6516](https://github.com/darktable-org/darktable/pull/6516)
 - [x] safe history copy [6520](https://github.com/darktable-org/darktable/pull/6520)
