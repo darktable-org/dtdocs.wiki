@@ -1,9 +1,32 @@
-This list reflects PRs with the 3.4 milestone that have been merged up to 31 October. I've just included things that look like new features or usermanual changes. Tick each one to confirm that the change is incorporated into dtdocs, or if no change is required.
+This list reflects PRs with the 3.4 milestone that have been merged up to 18 November. I've just included things that look like new features or usermanual changes. Tick each one to confirm that the change is incorporated into dtdocs, or if no change is required.
 
 Struck through items have been included (or are not required) in the WIP 3.4 blog post (https://hackmd.io/SEnOPyOeQ5i8xwXoPhYxYw)
 
 Newest items at the top
 
+- [ ] blending changes documentation [6931](https://github.com/darktable-org/darktable/pull/6931)
+- [ ] map view documentation update [6932](https://github.com/darktable-org/darktable/pull/6932)
+- [ ] move modulegroups search option from preferences to presets [6948](https://github.com/darktable-org/darktable/pull/6948)
+- [ ] filmic opencl [5762](https://github.com/darktable-org/darktable/pull/5762)
+- [ ] various module deprecations including soft deprecated preset [6915](https://github.com/darktable-org/darktable/pull/6915)
+- [ ] various module renames
+- [ ] module aliases [6894](https://github.com/darktable-org/darktable/pull/6894)
+- [ ] color calibration [4940](https://github.com/darktable-org/darktable/pull/4940)
+- [ ] scene-linear blending [4688](https://github.com/darktable-org/darktable/pull/4688)
+- [ ] chroma adaptation workflow [6823](https://github.com/darktable-org/darktable/pull/6823)
+- [ ] module group presets [6849](https://github.com/darktable-org/darktable/pull/6849)
+- [ ] hide output parametric mask channels by default [6845](https://github.com/darktable-org/darktable/pull/6845)
+- [ ] map - add view all locations button [6747](https://github.com/darktable-org/darktable/pull/6747)
+- [ ] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
+- [ ] change to ppd/dpi preferences [6425](https://github.com/darktable-org/darktable/pull/6425)
+- [ ] remove slideshow quality preference [6746](https://github.com/darktable-org/darktable/pull/6746)
+- [ ] slideshow borders [6757](https://github.com/darktable-org/darktable/pull/6757)
+- [ ] tone equalizer documentation updates [6756](https://github.com/darktable-org/darktable/pull/6756)
+- [ ] map - locations features [6613](https://github.com/darktable-org/darktable/pull/6613)
+- [ ] exporting styles dialog [6670](https://github.com/darktable-org/darktable/pull/6670)
+- [ ] iop ctrl+click reset to apply auto presets [6687](https://github.com/darktable-org/darktable/pull/6687)
+- [ ] Liquify draw multiple shapes [6693](https://github.com/darktable-org/darktable/pull/6693)
+- [ ] Always show accel toast [6690](https://github.com/darktable-org/darktable/pull/6690)
 - [x] expand single module - collapse across groups [5155](https://github.com/darktable-org/darktable/pull/5155)
 - [x] export scaling [6079](https://github.com/darktable-org/darktable/pull/6079)
 - [ ] mark changed prefs [6615](https://github.com/darktable-org/darktable/pull/6615)
