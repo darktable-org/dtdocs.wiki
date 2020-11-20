@@ -1,40 +1,93 @@
-This is currently just a link to various hackmd drafts indicating the current status of documentation edits and a couple of experiments.
+This list reflects PRs with the 3.4 milestone that have been merged up to 18 November. I've just included things that look like new features or usermanual changes. Tick each one to confirm that the change is incorporated into dtdocs, or if no change is required.
 
-If we're going to go with markdown as the ongoing format for this 'friendly fork' of the darktable documentation, we need to decide/agree some things.
+Struck through items have been included (or are not required) in the WIP 3.4 blog post (https://hackmd.io/SEnOPyOeQ5i8xwXoPhYxYw)
 
-### How are we going to host this online (assuming Hugo/goldmark?) and what markdown extensions are supported. It would be useful to spin up a PoC website with some dummy content so we can get some idea of structure.
- hugo site is here: https://paperdigits.github.io/dtdocs/
+Newest items at the top
 
-### How will the overall structure/layout (ToC and Physical file structure) be defined?
-
-Do we need something that'll do nested sections from separate files? In that case we can process with the dita open toolkit, which is a little more complexity than I wanted, but has a good amount of flexibility and can produce both PDF and ePub. The "map" of the content looks like this: 
-```
-# Remote Lighting Network
-   - [Introduction](introduction.md)
-   - [Alternative lighting setups](alternatives.md)
-       - [Low power installation](low-power.md)
-       - [High power installation](high-power.md)
-```
-### How do we link between sections? (we need to try to keep links to an absolute minimum to reduce future maintenance)
-
-We can use a relative path link in markdown: `[Link text](link.md)`
-
-### We need to agree some standards for creating screenshots (1080p screen with clean config directory seems reasonable) and agree to only include images where absolutely necessary (similarly, to reduce maintenance).
-
-Yes, that sounds good. We should also no include the WM chrome, so the screenshots look OS agnostic
-
-[matt-maguire] Should also agree on which theme to use in screenshots (eg. "darktable" default, or "darktable-elegant-grey").
-
-### We need to retain the ability to generate ebooks of the manual (preferably epub and pdf as a minimum) and agree how to do this (pandoc, presumably), ensuring it is compatible with the above decisions (structure, links and images are included correctly)
-
-the dita open toolkit can produce both PDF and ePub. You can see about using docker to build here: https://www.dita-ot.org/dev/topics/creating-docker-images.html
-
-Alternatively we can use pandoc, though pandoc does not allow us to give hierarchy to the markdown files.
-
-### We need to decide how the pages will be translated
-
-I'd vote that we use something like [Weblate](https://weblate.org/en/). We can spin up our own instance, or have a community instance that is sponsored by pixls, I'm sure.
-
-### We need to agree how we're going to tag/index stuff
-
-We should keep our markdown files small and on-topic, then use the markdown yaml header to tag things. We need a basic tagging vocabulary, but the amount that the current docs are indexed is overkill. Also the HTML website will have full text search (which isn't quite working yet in the current demo).
+- [ ] blending changes documentation [6931](https://github.com/darktable-org/darktable/pull/6931)
+- [ ] map view documentation update [6932](https://github.com/darktable-org/darktable/pull/6932)
+- [ ] move modulegroups search option from preferences to presets [6948](https://github.com/darktable-org/darktable/pull/6948)
+- [ ] ~~filmic opencl~~ [5762](https://github.com/darktable-org/darktable/pull/5762)
+- [ ] ~~various module deprecations including soft deprecated preset~~ [6915](https://github.com/darktable-org/darktable/pull/6915)
+- [ ] ~~various module renames~~
+- [ ] ~~module aliases~~ [6894](https://github.com/darktable-org/darktable/pull/6894)
+- [ ] ~~color calibration~~ [4940](https://github.com/darktable-org/darktable/pull/4940)
+- [ ] scene-linear blending [4688](https://github.com/darktable-org/darktable/pull/4688)
+- [ ] ~~chroma adaptation workflow~~ [6823](https://github.com/darktable-org/darktable/pull/6823)
+- [ ] ~~module group presets~~ [6849](https://github.com/darktable-org/darktable/pull/6849)
+- [ ] hide output parametric mask channels by default [6845](https://github.com/darktable-org/darktable/pull/6845)
+- [ ] map - add view all locations button [6747](https://github.com/darktable-org/darktable/pull/6747)
+- [ ] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
+- [ ] change to ppd/dpi preferences [6425](https://github.com/darktable-org/darktable/pull/6425)
+- [ ] ~~remove slideshow quality preference~~ [6746](https://github.com/darktable-org/darktable/pull/6746)
+- [ ] slideshow borders [6757](https://github.com/darktable-org/darktable/pull/6757)
+- [ ] tone equalizer documentation updates [6756](https://github.com/darktable-org/darktable/pull/6756)
+- [ ] map - locations features [6613](https://github.com/darktable-org/darktable/pull/6613)
+- [ ] exporting styles dialog [6670](https://github.com/darktable-org/darktable/pull/6670)
+- [ ] ~~iop ctrl+click reset to apply auto presets~~ [6687](https://github.com/darktable-org/darktable/pull/6687)
+- [ ] Liquify draw multiple shapes [6693](https://github.com/darktable-org/darktable/pull/6693)
+- [ ] ~~Always show accel toast~~ [6690](https://github.com/darktable-org/darktable/pull/6690)
+- [x] ~~expand single module - collapse across groups~~ [5155](https://github.com/darktable-org/darktable/pull/5155)
+- [x] ~~export scaling~~ [6079](https://github.com/darktable-org/darktable/pull/6079)
+- [ ] ~~mark changed prefs~~ [6615](https://github.com/darktable-org/darktable/pull/6615)
+- [ ] presets fix [6592](https://github.com/darktable-org/darktable/pull/6592)
+- [x] ~~tone eq EIGF~~ [6444](https://github.com/darktable-org/darktable/pull/6444)
+- [x] ~~safe copy further changes~~ [6587](https://github.com/darktable-org/darktable/pull/6587)
+- [x] color contrast control names [6525](https://github.com/darktable-org/darktable/pull/6525)
+- [x] more monochrome workflow [6516](https://github.com/darktable-org/darktable/pull/6516)
+- [x] ~~safe history copy~~ [6520](https://github.com/darktable-org/darktable/pull/6520)
+- [x] ~~fix popover padding~~ [6521](https://github.com/darktable-org/darktable/pull/6521) - improved screenshot for `module-reference/utility-modules/darkroom/clipping`
+- [ ] module group presets [6489](https://github.com/darktable-org/darktable/pull/6489)
+- [x] ~~usermanual: color management~~ [6499](https://github.com/darktable-org/darktable/pull/6499)
+- [x] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
+- [x] add monochrome to presets autoapply [6496](https://github.com/darktable-org/darktable/pull/6496) -- official manual updates here [6505](https://github.com/darktable-org/darktable/pull/6505)
+- [x] iop layouts [5683](https://github.com/darktable-org/darktable/pull/5683) Mostly done. Waiting for new presets PR to land.
+- [x] ~option to hide built-in presets~ [6398](https://github.com/darktable-org/darktable/pull/6398)
+- [x] monochrome images workflow [6447](https://github.com/darktable-org/darktable/pull/6447) -- official manual updates here [6501](https://github.com/darktable-org/darktable/pull/6501)
+- [x] ~~export module print size enhancements~~ [6465](https://github.com/darktable-org/darktable/pull/6465)
+- [x] ~~retouch wavelet scale speedup~~ [5522](https://github.com/darktable-org/darktable/pull/5522)
+- [x] ~~libs height adjustment~~ [6408](https://github.com/darktable-org/darktable/pull/6408) and [6389](https://github.com/darktable-org/darktable/pull/6389)
+- [x] ~~preferences - highlight non-default values~~ [6429](https://github.com/darktable-org/darktable/pull/6429)
+- [x] ~~performance - don't run IOPs that don't contribute to mask display~~ [5516](https://github.com/darktable-org/darktable/pull/5516)
+- [x] ~~preferences - rename "show search and module text entry"~~ [6414](https://github.com/darktable-org/darktable/pull/6414)
+- [x] ~~database backups and corruption checks~~ [6348](https://github.com/darktable-org/darktable/pull/6348)
+- [x] ~~resized notebook tabs~~ [6375](https://github.com/darktable-org/darktable/pull/6375)
+- [x] ~~overhaul global color picker~~ [6350](https://github.com/darktable-org/darktable/pull/6350) plus [6367](https://github.com/darktable-org/darktable/pull/6367) and [6368](https://github.com/darktable-org/darktable/pull/6368)
+- [x] ~~module name ellipsization~~ [6334](https://github.com/darktable-org/darktable/pull/6334) No impact on usermanual
+- [x] ~~usermanual: add rgb curve & levels. Update color zones & tone curve~~ [6323](https://github.com/darktable-org/darktable/pull/6323)
+- [x] ~~dynamic header buttons~~ [6224](https://github.com/darktable-org/darktable/pull/6224); usermanual changes in [6332](https://github.com/darktable-org/darktable/pull/6332)
+- [x] ~~usermanual: import from camera changes~~ [6314](https://github.com/darktable-org/darktable/pull/6314)
+- [x] ~~inline iop renaming~~ [6021](https://github.com/darktable-org/darktable/pull/6021)
+- [x] ~~introspection to show changes in history stack~~ [5770](https://github.com/darktable-org/darktable/pull/5770); usermanual changes in [6105](https://github.com/darktable-org/darktable/pull/6105)
+- [x] ~~usermanual: colorpicker layout changes~~ [6350](https://github.com/darktable-org/darktable/pull/6350)
+- [x] ~~usermanual: tons of changes~~ [6290](https://github.com/darktable-org/darktable/pull/6290)
+- [x] ~~usermanual: some more changes~~ [6297](https://github.com/darktable-org/darktable/pull/6297)
+- [x] ~~channelmixer: preserve highlights~~ [4687](https://github.com/darktable-org/darktable/pull/4687)
+- [x] ~~usermanual: crop and rotate~~ [6233](https://github.com/darktable-org/darktable/pull/6233)
+- [x] ~~overexposure warning~~ [6253](https://github.com/darktable-org/darktable/pull/6253)
+- [x] ~~filmic: improved graph views~~ [5996](https://github.com/darktable-org/darktable/pull/5996)
+- [x] ~~collect: combobox grouping~~ [6215](https://github.com/darktable-org/darktable/pull/6215)
+- [x] ~~usermanual: preferences rework~~ [6146](https://github.com/darktable-org/darktable/pull/6146)
+- [x] ~~signal debugging~~ [5433](https://github.com/darktable-org/darktable/pull/5433)
+- [x] ~~usermanual: exposure bias~~ [6149](https://github.com/darktable-org/darktable/pull/6149)
+- [x] presets: rework [6093](https://github.com/darktable-org/darktable/pull/6093)
+- [x] ~~whitebalance: ui rework~~ [4360](https://github.com/darktable-org/darktable/pull/4360)
+- [x] ~~nlmeans: speedup~~ [5974](https://github.com/darktable-org/darktable/pull/5974)
+- [x] ~~workflow prefs: no restart~~ [6097](https://github.com/darktable-org/darktable/pull/6097)
+- [x] ~~pixelpipe cache for faster UI~~ [5576](https://github.com/darktable-org/darktable/pull/5576)
+- [x] ~~contrast equalizer speedup~~ [5213](https://github.com/darktable-org/darktable/pull/5213)
+- [x] ~~darktable-cli new features~~ [6054](https://github.com/darktable-org/darktable/pull/6054)
+- [x] ~~usermanual: more updates~~ [6055](https://github.com/darktable-org/darktable/pull/6055)
+- [x] ~~usermanual: keyboard shortcuts~~ [6050](https://github.com/darktable-org/darktable/pull/6050)
+- [x] ~~usermanual: screen layout~~ [6052](https://github.com/darktable-org/darktable/pull/6052)
+- [x] ~~truncate history stack~~ [6042](https://github.com/darktable-org/darktable/pull/6042) and docs [6048](https://github.com/darktable-org/darktable/pull/6048)
+- [x] ~~preferences: restart required toast~~ [6036](https://github.com/darktable-org/darktable/pull/6036) [5957](https://github.com/darktable-org/darktable/pull/5957)
+- [x] ~~histogram in tethering mode~~ [5714](https://github.com/darktable-org/darktable/pull/5714)
+- [x] ~~similar interfaces for basecurve/tonecurve~~ [6043](https://github.com/darktable-org/darktable/pull/6043)
+- [x] ~~preferences: separate delete/discard options~~ [6016](https://github.com/darktable-org/darktable/pull/6016)
+- [x] ~~bilateral filter speedup~~ [5998](https://github.com/darktable-org/darktable/pull/5998)
+- [x] ~~wavelet denoise speedup~~ [5204](https://github.com/darktable-org/darktable/pull/5204)
+- [x] ~~wavelet retouch speedup~~ [5205](https://github.com/darktable-org/darktable/pull/5205)
+- [x] ~~theme tweaks workflow improvement~~ [5969](https://github.com/darktable-org/darktable/pull/5969)
+- [x] ~~focus peaking button~~ [5798](https://github.com/darktable-org/darktable/pull/5798)
+- [x] ~~retouch gui rework~~ [5497](https://github.com/darktable-org/darktable/pull/5497) Just a screenshot. Already covered.
