@@ -21,7 +21,7 @@ Newest items at the top
 - [ ] change to ppd/dpi preferences [6425](https://github.com/darktable-org/darktable/pull/6425)
 - [ ] ~~remove slideshow quality preference~~ [6746](https://github.com/darktable-org/darktable/pull/6746)
 - [ ] slideshow borders [6757](https://github.com/darktable-org/darktable/pull/6757)
-- [ ] tone equalizer documentation updates [6756](https://github.com/darktable-org/darktable/pull/6756)
+- [x] tone equalizer documentation updates [6756](https://github.com/darktable-org/darktable/pull/6756)
 - [x] map - locations features [6613](https://github.com/darktable-org/darktable/pull/6613)
 - [ ] exporting styles dialog [6670](https://github.com/darktable-org/darktable/pull/6670)
 - [x] ~~iop ctrl+click reset to apply auto presets~~ [6687](https://github.com/darktable-org/darktable/pull/6687)
