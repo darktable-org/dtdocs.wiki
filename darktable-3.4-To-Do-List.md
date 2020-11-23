@@ -13,7 +13,7 @@ Newest items at the top
 - [x] ~~module aliases~~ [6894](https://github.com/darktable-org/darktable/pull/6894)
 - [x] ~~color calibration~~ [4940](https://github.com/darktable-org/darktable/pull/4940)
 - [ ] scene-linear blending [4688](https://github.com/darktable-org/darktable/pull/4688)
-- [ ] ~~chroma adaptation workflow~~ [6823](https://github.com/darktable-org/darktable/pull/6823)
+- [x] ~~chroma adaptation workflow~~ [6823](https://github.com/darktable-org/darktable/pull/6823)
 - [x] ~~module group presets~~ [6849](https://github.com/darktable-org/darktable/pull/6849)
 - [ ] hide output parametric mask channels by default [6845](https://github.com/darktable-org/darktable/pull/6845)
 - [ ] map - add view all locations button [6747](https://github.com/darktable-org/darktable/pull/6747)
