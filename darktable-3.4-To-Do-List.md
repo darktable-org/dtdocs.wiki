@@ -24,7 +24,7 @@ Newest items at the top
 - [ ] tone equalizer documentation updates [6756](https://github.com/darktable-org/darktable/pull/6756)
 - [x] map - locations features [6613](https://github.com/darktable-org/darktable/pull/6613)
 - [ ] exporting styles dialog [6670](https://github.com/darktable-org/darktable/pull/6670)
-- [ ] ~~iop ctrl+click reset to apply auto presets~~ [6687](https://github.com/darktable-org/darktable/pull/6687)
+- [x] ~~iop ctrl+click reset to apply auto presets~~ [6687](https://github.com/darktable-org/darktable/pull/6687)
 - [ ] Liquify draw multiple shapes [6693](https://github.com/darktable-org/darktable/pull/6693)
 - [x] ~~Always show accel toast~~ [6690](https://github.com/darktable-org/darktable/pull/6690)
 - [x] ~~expand single module - collapse across groups~~ [5155](https://github.com/darktable-org/darktable/pull/5155)
