@@ -37,7 +37,7 @@ Newest items at the top
 - [x] more monochrome workflow [6516](https://github.com/darktable-org/darktable/pull/6516)
 - [x] ~~safe history copy~~ [6520](https://github.com/darktable-org/darktable/pull/6520)
 - [x] ~~fix popover padding~~ [6521](https://github.com/darktable-org/darktable/pull/6521) - improved screenshot for `module-reference/utility-modules/darkroom/clipping`
-- [ ] module group presets [6489](https://github.com/darktable-org/darktable/pull/6489)
+- [x] module group presets [6489](https://github.com/darktable-org/darktable/pull/6489)
 - [x] ~~usermanual: color management~~ [6499](https://github.com/darktable-org/darktable/pull/6499)
 - [x] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
 - [x] add monochrome to presets autoapply [6496](https://github.com/darktable-org/darktable/pull/6496) -- official manual updates here [6505](https://github.com/darktable-org/darktable/pull/6505)
