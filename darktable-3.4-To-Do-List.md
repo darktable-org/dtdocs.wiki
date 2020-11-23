@@ -6,12 +6,12 @@ Newest items at the top
 
 - [ ] blending changes documentation [6931](https://github.com/darktable-org/darktable/pull/6931)
 - [ ] map view documentation update [6932](https://github.com/darktable-org/darktable/pull/6932)
-- [ ] move modulegroups search option from preferences to presets [6948](https://github.com/darktable-org/darktable/pull/6948)
-- [ ] ~~filmic opencl~~ [5762](https://github.com/darktable-org/darktable/pull/5762)
-- [ ] ~~various module deprecations including soft deprecated preset~~ [6915](https://github.com/darktable-org/darktable/pull/6915)
-- [ ] ~~various module renames~~
-- [ ] ~~module aliases~~ [6894](https://github.com/darktable-org/darktable/pull/6894)
-- [ ] ~~color calibration~~ [4940](https://github.com/darktable-org/darktable/pull/4940)
+- [x] move modulegroups search option from preferences to presets [6948](https://github.com/darktable-org/darktable/pull/6948)
+- [x] ~~filmic opencl~~ [5762](https://github.com/darktable-org/darktable/pull/5762)
+- [x] ~~various module deprecations including soft deprecated preset~~ [6915](https://github.com/darktable-org/darktable/pull/6915)
+- [x] ~~various module renames~~
+- [x] ~~module aliases~~ [6894](https://github.com/darktable-org/darktable/pull/6894)
+- [x] ~~color calibration~~ [4940](https://github.com/darktable-org/darktable/pull/4940)
 - [ ] scene-linear blending [4688](https://github.com/darktable-org/darktable/pull/4688)
 - [ ] ~~chroma adaptation workflow~~ [6823](https://github.com/darktable-org/darktable/pull/6823)
 - [ ] ~~module group presets~~ [6849](https://github.com/darktable-org/darktable/pull/6849)
@@ -22,7 +22,7 @@ Newest items at the top
 - [ ] ~~remove slideshow quality preference~~ [6746](https://github.com/darktable-org/darktable/pull/6746)
 - [ ] slideshow borders [6757](https://github.com/darktable-org/darktable/pull/6757)
 - [ ] tone equalizer documentation updates [6756](https://github.com/darktable-org/darktable/pull/6756)
-- [ ] map - locations features [6613](https://github.com/darktable-org/darktable/pull/6613)
+- [x] map - locations features [6613](https://github.com/darktable-org/darktable/pull/6613)
 - [ ] exporting styles dialog [6670](https://github.com/darktable-org/darktable/pull/6670)
 - [ ] ~~iop ctrl+click reset to apply auto presets~~ [6687](https://github.com/darktable-org/darktable/pull/6687)
 - [ ] Liquify draw multiple shapes [6693](https://github.com/darktable-org/darktable/pull/6693)
