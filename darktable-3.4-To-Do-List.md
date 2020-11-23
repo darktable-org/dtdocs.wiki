@@ -15,7 +15,7 @@ Newest items at the top
 - [ ] scene-linear blending [4688](https://github.com/darktable-org/darktable/pull/4688)
 - [x] ~~chroma adaptation workflow~~ [6823](https://github.com/darktable-org/darktable/pull/6823)
 - [x] ~~module group presets~~ [6849](https://github.com/darktable-org/darktable/pull/6849)
-- [ ] hide output parametric mask channels by default [6845](https://github.com/darktable-org/darktable/pull/6845)
+- [x] hide output parametric mask channels by default [6845](https://github.com/darktable-org/darktable/pull/6845)
 - [ ] map - add view all locations button [6747](https://github.com/darktable-org/darktable/pull/6747)
 - [ ] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
 - [ ] change to ppd/dpi preferences [6425](https://github.com/darktable-org/darktable/pull/6425)
