@@ -12,7 +12,7 @@ Newest items at the top
 - [x] ~~various module renames~~
 - [x] ~~module aliases~~ [6894](https://github.com/darktable-org/darktable/pull/6894)
 - [x] ~~color calibration~~ [4940](https://github.com/darktable-org/darktable/pull/4940)
-- [ ] scene-linear blending [4688](https://github.com/darktable-org/darktable/pull/4688)
+- [x] scene-linear blending [4688](https://github.com/darktable-org/darktable/pull/4688) - raised as a dtdocs issue [156](https://github.com/darktable-org/dtdocs/issues/156)
 - [x] ~~chroma adaptation workflow~~ [6823](https://github.com/darktable-org/darktable/pull/6823)
 - [x] ~~module group presets~~ [6849](https://github.com/darktable-org/darktable/pull/6849)
 - [x] hide output parametric mask channels by default [6845](https://github.com/darktable-org/darktable/pull/6845)
