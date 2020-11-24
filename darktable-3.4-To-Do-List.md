@@ -17,7 +17,7 @@ Newest items at the top
 - [x] ~~module group presets~~ [6849](https://github.com/darktable-org/darktable/pull/6849)
 - [x] hide output parametric mask channels by default [6845](https://github.com/darktable-org/darktable/pull/6845)
 - [x] map - add view all locations button [6747](https://github.com/darktable-org/darktable/pull/6747)
-- [ ] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
+- [x] map - highlight groups containing selected images [6478](https://github.com/darktable-org/darktable/pull/6478)
 - [x] change to ppd/dpi preferences [6425](https://github.com/darktable-org/darktable/pull/6425)
 - [x] ~~remove slideshow quality preference~~ [6746](https://github.com/darktable-org/darktable/pull/6746)
 - [x] slideshow borders [6757](https://github.com/darktable-org/darktable/pull/6757)
