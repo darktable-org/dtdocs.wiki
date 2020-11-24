@@ -4,7 +4,7 @@ Struck through items have been included (or are not required) in the WIP 3.4 blo
 
 Newest items at the top
 
-- [ ] blending changes documentation [6931](https://github.com/darktable-org/darktable/pull/6931)
+- [x] blending changes documentation [6931](https://github.com/darktable-org/darktable/pull/6931)
 - [x] map view documentation update [6932](https://github.com/darktable-org/darktable/pull/6932)
 - [x] move modulegroups search option from preferences to presets [6948](https://github.com/darktable-org/darktable/pull/6948)
 - [x] ~~filmic opencl~~ [5762](https://github.com/darktable-org/darktable/pull/5762)
